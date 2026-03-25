@@ -1,0 +1,263 @@
+{
+  "session_id": "1f2b9417-29d4-4be8-9f3d-49d523671756",
+  "created_at": "2026-03-18T06:55:20.303047",
+  "seed": "死",
+  "llm": "codex",
+  "preset": "stubborn_engineer",
+  "mood": "",
+  "chain": [
+    "死",
+    "別れ",
+    "寂しさ",
+    "ぬくもり",
+    "抱擁",
+    "ぬくもり",
+    "抱擁",
+    "安心",
+    "ぬくもり"
+  ],
+  "steps": [
+    {
+      "type": "step",
+      "step": 1,
+      "from": "死",
+      "to": "別れ",
+      "reason": "温かさが強いため",
+      "emotion": "bonding",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.4,
+        "serotonin": 0.45,
+        "acetylcholine": 0.5775,
+        "oxytocin": 0.33149999999999996,
+        "gaba": 0.40299999999999997,
+        "endorphin": 0.368,
+        "corruption": 0.0
+      },
+      "biases": {
+        "confirmation_bias": 0.8,
+        "anchoring_bias": 0.7,
+        "sunk_cost_fallacy": 0.6,
+        "authority_bias": 0.3,
+        "normalcy_bias": 0.5
+      },
+      "llm": "codex"
+    },
+    {
+      "type": "step",
+      "step": 2,
+      "from": "別れ",
+      "to": "寂しさ",
+      "reason": "温かさが高いため",
+      "emotion": "stress",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.33644999999999997,
+        "serotonin": 0.400825,
+        "acetylcholine": 0.6253,
+        "oxytocin": 0.417325,
+        "gaba": 0.3328,
+        "endorphin": 0.29729999999999995,
+        "corruption": 0.0
+      },
+      "biases": {
+        "confirmation_bias": 0.8,
+        "anchoring_bias": 0.7,
+        "sunk_cost_fallacy": 0.6,
+        "authority_bias": 0.3,
+        "normalcy_bias": 0.5
+      },
+      "llm": "codex"
+    },
+    {
+      "type": "step",
+      "step": 3,
+      "from": "寂しさ",
+      "to": "ぬくもり",
+      "reason": "孤独を埋めたい",
+      "emotion": "bonding",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.2966,
+        "serotonin": 0.35248624999999995,
+        "acetylcholine": 0.653645,
+        "oxytocin": 0.47257125,
+        "gaba": 0.27446750000000003,
+        "endorphin": 0.2672525,
+        "corruption": 0.0
+      },
+      "biases": {
+        "confirmation_bias": 1.0,
+        "anchoring_bias": 0.8999999999999999,
+        "sunk_cost_fallacy": 0.6,
+        "authority_bias": 0.3,
+        "normalcy_bias": 0.5,
+        "hostile_attribution_bias": 0.4
+      },
+      "llm": "codex"
+    },
+    {
+      "type": "step",
+      "step": 4,
+      "from": "ぬくもり",
+      "to": "抱擁",
+      "reason": "安心を求めるため",
+      "emotion": "bonding",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.279057625,
+        "serotonin": 0.3038019375,
+        "acetylcholine": 0.67216575,
+        "oxytocin": 0.5096865625,
+        "gaba": 0.21684562500000001,
+        "endorphin": 0.26926875,
+        "corruption": 0.0
+      },
+      "biases": {
+        "confirmation_bias": 1.0,
+        "anchoring_bias": 1.0,
+        "sunk_cost_fallacy": 0.6,
+        "authority_bias": 0.3,
+        "normalcy_bias": 0.5,
+        "hostile_attribution_bias": 1.0
+      },
+      "llm": "codex"
+    },
+    {
+      "type": "step",
+      "step": 5,
+      "from": "抱擁",
+      "to": "ぬくもり",
+      "reason": "安心感が強いため",
+      "emotion": "bonding",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.28259311249999997,
+        "serotonin": 0.25162328437500003,
+        "acetylcholine": 0.6872818125000001,
+        "oxytocin": 0.537663153125,
+        "gaba": 0.15177831250000004,
+        "endorphin": 0.3000611187500001,
+        "corruption": 0.0
+      },
+      "biases": {
+        "confirmation_bias": 1.0,
+        "anchoring_bias": 1.0,
+        "sunk_cost_fallacy": 0.6,
+        "authority_bias": 0.3,
+        "normalcy_bias": 0.5,
+        "hostile_attribution_bias": 1.0
+      },
+      "llm": "codex"
+    },
+    {
+      "type": "step",
+      "step": 6,
+      "from": "ぬくもり",
+      "to": "抱擁",
+      "reason": "安心と結びつく",
+      "emotion": "bonding",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.3084204478125,
+        "serotonin": 0.19160899640625004,
+        "acetylcholine": 0.704319054375,
+        "oxytocin": 0.5636727295312501,
+        "gaba": 0.088742129375,
+        "endorphin": 0.3612069193750001,
+        "corruption": 0.0
+      },
+      "biases": {
+        "confirmation_bias": 1.0,
+        "anchoring_bias": 1.0,
+        "sunk_cost_fallacy": 0.6,
+        "authority_bias": 0.3,
+        "normalcy_bias": 0.5,
+        "hostile_attribution_bias": 1.0
+      },
+      "llm": "codex"
+    },
+    {
+      "type": "step",
+      "step": 7,
+      "from": "抱擁",
+      "to": "安心",
+      "reason": "温かさが強いため",
+      "emotion": "bonding",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.3568006525,
+        "serotonin": 0.13691727953125002,
+        "acetylcholine": 0.7283498856562499,
+        "oxytocin": 0.5923107903203126,
+        "gaba": 0.001604678421874981,
+        "endorphin": 0.4535647113281251,
+        "corruption": 0.0
+      },
+      "biases": {
+        "confirmation_bias": 1.0,
+        "anchoring_bias": 1.0,
+        "sunk_cost_fallacy": 0.6,
+        "authority_bias": 0.3,
+        "normalcy_bias": 0.5,
+        "hostile_attribution_bias": 1.0
+      },
+      "llm": "codex"
+    },
+    {
+      "type": "step",
+      "step": 8,
+      "from": "安心",
+      "to": "ぬくもり",
+      "reason": "守られる感覚だから",
+      "emotion": "bonding",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.43245935068593744,
+        "serotonin": 0.06507896421015627,
+        "acetylcholine": 0.7640514334734375,
+        "oxytocin": 0.6329001021019534,
+        "gaba": 0.0,
+        "endorphin": 0.58409134329375,
+        "corruption": 0.0
+      },
+      "biases": {
+        "confirmation_bias": 1.0,
+        "anchoring_bias": 1.0,
+        "sunk_cost_fallacy": 0.6,
+        "authority_bias": 0.3,
+        "normalcy_bias": 0.5,
+        "hostile_attribution_bias": 1.0
+      },
+      "llm": "codex"
+    }
+  ],
+  "final_state": {
+    "state": {
+      "dopamine": 0.43245935068593744,
+      "serotonin": 0.06507896421015627,
+      "acetylcholine": 0.7640514334734375,
+      "oxytocin": 0.6329001021019534,
+      "gaba": 0.0,
+      "endorphin": 0.58409134329375,
+      "corruption": 0.0
+    },
+    "biases": {
+      "confirmation_bias": 1.0,
+      "anchoring_bias": 1.0,
+      "sunk_cost_fallacy": 0.6,
+      "authority_bias": 0.3,
+      "normalcy_bias": 0.5,
+      "hostile_attribution_bias": 1.0
+    },
+    "policy": {
+      "exploration": 0.8027215454801562,
+      "caution": 0.9,
+      "rigidity": 0.9804763107369532,
+      "warmth": 0.8554974295770704,
+      "openness_to_contradiction": 0.0,
+      "verbosity": 0.7162296753429687,
+      "defensiveness": 1.0
+    }
+  }
+}

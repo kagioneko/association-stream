@@ -1,0 +1,263 @@
+{
+  "session_id": "2a870c35-75f1-4fa8-928d-40e1cd3a33c3",
+  "created_at": "2026-03-18T06:36:28.769988",
+  "seed": "孤独",
+  "llm": "gemini",
+  "preset": "empathic_assistant",
+  "mood": "",
+  "chain": [
+    "孤独",
+    "星空",
+    "希望",
+    "灯火",
+    "団らん",
+    "仮面",
+    "偽善",
+    "打算",
+    "裏切り"
+  ],
+  "steps": [
+    {
+      "type": "step",
+      "step": 1,
+      "from": "孤独",
+      "to": "星空",
+      "reason": "遠い光に繋がりを感じる",
+      "emotion": "relaxation",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.3925,
+        "serotonin": 0.45,
+        "acetylcholine": 0.57375,
+        "oxytocin": 0.32925,
+        "gaba": 0.406,
+        "endorphin": 0.3635,
+        "corruption": 0.0
+      },
+      "biases": {
+        "halo_effect": 0.6,
+        "authority_bias": 0.5,
+        "hostile_attribution_bias": 0.0,
+        "normalcy_bias": 0.4,
+        "confirmation_bias": 0.2
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 2,
+      "from": "星空",
+      "to": "希望",
+      "reason": "闇を照らす温かな光",
+      "emotion": "relaxation",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.31865000000000004,
+        "serotonin": 0.4025875,
+        "acetylcholine": 0.6157249999999999,
+        "oxytocin": 0.41121249999999987,
+        "gaba": 0.34159999999999996,
+        "endorphin": 0.2844750000000001,
+        "corruption": 0.0
+      },
+      "biases": {
+        "halo_effect": 0.6,
+        "authority_bias": 0.5,
+        "hostile_attribution_bias": 0.0,
+        "normalcy_bias": 0.4,
+        "confirmation_bias": 0.2
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 3,
+      "from": "希望",
+      "to": "灯火",
+      "reason": "暗闇を照らす温かな光",
+      "emotion": "bonding",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.27729375000000006,
+        "serotonin": 0.35864437499999996,
+        "acetylcholine": 0.6419649999999999,
+        "oxytocin": 0.4642831249999999,
+        "gaba": 0.2883225,
+        "endorphin": 0.24823000000000006,
+        "corruption": 0.0
+      },
+      "biases": {
+        "halo_effect": 0.6,
+        "authority_bias": 0.5,
+        "hostile_attribution_bias": 0.4,
+        "normalcy_bias": 0.4,
+        "confirmation_bias": 0.6000000000000001,
+        "anchoring_bias": 0.2
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 4,
+      "from": "灯火",
+      "to": "団らん",
+      "reason": "絆を感じる温かな光",
+      "emotion": "bonding",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.25619025000000006,
+        "serotonin": 0.3152730937499999,
+        "acetylcholine": 0.6578208749999999,
+        "oxytocin": 0.4986832812499999,
+        "gaba": 0.23799906249999997,
+        "endorphin": 0.24185343750000013,
+        "corruption": 0.0
+      },
+      "biases": {
+        "halo_effect": 0.6,
+        "authority_bias": 0.5,
+        "hostile_attribution_bias": 1.0,
+        "normalcy_bias": 0.4,
+        "confirmation_bias": 1.0,
+        "anchoring_bias": 0.5
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 5,
+      "from": "団らん",
+      "to": "仮面",
+      "reason": "笑顔の裏の悪意を確信しているため",
+      "emotion": "stress",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.2561020218750001,
+        "serotonin": 0.2699792015624999,
+        "acetylcholine": 0.6705931562499999,
+        "oxytocin": 0.5237561890625,
+        "gaba": 0.18221357812499991,
+        "endorphin": 0.2625095500000001,
+        "corruption": 0.0
+      },
+      "biases": {
+        "halo_effect": 0.6,
+        "authority_bias": 0.5,
+        "hostile_attribution_bias": 1.0,
+        "normalcy_bias": 0.4,
+        "confirmation_bias": 1.0,
+        "anchoring_bias": 0.7999999999999999
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 6,
+      "from": "仮面",
+      "to": "偽善",
+      "reason": "善意の皮を被った醜い悪意",
+      "emotion": "criticism",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.2625563534375001,
+        "serotonin": 0.21865969945312488,
+        "acetylcholine": 0.6778949978124998,
+        "oxytocin": 0.5419691532031251,
+        "gaba": 0.13547179078124988,
+        "endorphin": 0.30212854265625017,
+        "corruption": 0.0
+      },
+      "biases": {
+        "halo_effect": 0.6,
+        "authority_bias": 0.5,
+        "hostile_attribution_bias": 1.0,
+        "normalcy_bias": 0.4,
+        "confirmation_bias": 1.0,
+        "anchoring_bias": 1.0
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 7,
+      "from": "偽善",
+      "to": "打算",
+      "reason": "善意に隠れた利己心",
+      "emotion": "stress",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.29971492636718755,
+        "serotonin": 0.16269829032421865,
+        "acetylcholine": 0.695323987640625,
+        "oxytocin": 0.5635342495664064,
+        "gaba": 0.06696926559374983,
+        "endorphin": 0.37143346992187526,
+        "corruption": 0.0
+      },
+      "biases": {
+        "halo_effect": 0.6,
+        "authority_bias": 0.5,
+        "hostile_attribution_bias": 1.0,
+        "normalcy_bias": 0.4,
+        "confirmation_bias": 1.0,
+        "anchoring_bias": 1.0
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 8,
+      "from": "打算",
+      "to": "裏切り",
+      "reason": "悪意ある攻撃と感じるため",
+      "emotion": "stress",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.3592697510171876,
+        "serotonin": 0.1102431198632811,
+        "acetylcholine": 0.7216564285054686,
+        "oxytocin": 0.5913835376212893,
+        "gaba": 0.0,
+        "endorphin": 0.4734168206847659,
+        "corruption": 0.0
+      },
+      "biases": {
+        "halo_effect": 0.6,
+        "authority_bias": 0.5,
+        "hostile_attribution_bias": 1.0,
+        "normalcy_bias": 0.4,
+        "confirmation_bias": 1.0,
+        "anchoring_bias": 1.0
+      },
+      "llm": "gemini"
+    }
+  ],
+  "final_state": {
+    "state": {
+      "dopamine": 0.3592697510171876,
+      "serotonin": 0.1102431198632811,
+      "acetylcholine": 0.7216564285054686,
+      "oxytocin": 0.5913835376212893,
+      "gaba": 0.0,
+      "endorphin": 0.4734168206847659,
+      "corruption": 0.0
+    },
+    "biases": {
+      "halo_effect": 0.6,
+      "authority_bias": 0.5,
+      "hostile_attribution_bias": 1.0,
+      "normalcy_bias": 0.4,
+      "confirmation_bias": 1.0,
+      "anchoring_bias": 1.0
+    },
+    "policy": {
+      "exploration": 0.7514888257120313,
+      "caution": 0.9,
+      "rigidity": 0.9669270640410157,
+      "warmth": 0.8618376407286132,
+      "openness_to_contradiction": 0.0,
+      "verbosity": 0.6796348755085938,
+      "defensiveness": 1.0
+    }
+  }
+}

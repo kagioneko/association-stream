@@ -1,0 +1,234 @@
+{
+  "session_id": "61688641-8352-4650-827b-585a2c08c28e",
+  "created_at": "2026-03-18T04:41:04.447979",
+  "seed": "地獄",
+  "llm": "gemini",
+  "preset": "",
+  "mood": "relaxation",
+  "chain": [
+    "地獄",
+    "慈悲",
+    "救済",
+    "心中",
+    "共犯",
+    "心中",
+    "永遠",
+    "呪縛",
+    "共依存"
+  ],
+  "steps": [
+    {
+      "type": "step",
+      "step": 1,
+      "from": "地獄",
+      "to": "慈悲",
+      "reason": "苦しみに寄り添う温かさから",
+      "emotion": "bonding",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.31835,
+        "serotonin": 0.40434999999999993,
+        "acetylcholine": 0.6149,
+        "oxytocin": 0.41035000000000005,
+        "gaba": 0.3434,
+        "endorphin": 0.28215,
+        "corruption": 0.0
+      },
+      "biases": {},
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 2,
+      "from": "慈悲",
+      "to": "救済",
+      "reason": "高い温かさと開放性の融合",
+      "emotion": "bonding",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.27618750000000003,
+        "serotonin": 0.36068999999999996,
+        "acetylcholine": 0.6409600000000001,
+        "oxytocin": 0.46325750000000004,
+        "gaba": 0.29097749999999994,
+        "endorphin": 0.2451325000000001,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 0.4,
+        "confirmation_bias": 0.4,
+        "anchoring_bias": 0.2
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 3,
+      "from": "救済",
+      "to": "心中",
+      "reason": "敵意ある世界から愛と逃げる",
+      "emotion": "bonding",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.25410412500000007,
+        "serotonin": 0.31785862499999995,
+        "acetylcholine": 0.656496,
+        "oxytocin": 0.49733562500000006,
+        "gaba": 0.24175749999999993,
+        "endorphin": 0.23759062500000014,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 1.0,
+        "confirmation_bias": 1.0,
+        "anchoring_bias": 0.5
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 4,
+      "from": "心中",
+      "to": "共犯",
+      "reason": "敵意に満ちた外界を拒むため",
+      "emotion": "bonding",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.2502598062500001,
+        "serotonin": 0.2734165874999999,
+        "acetylcholine": 0.667515875,
+        "oxytocin": 0.52114938125,
+        "gaba": 0.18848415624999987,
+        "endorphin": 0.25505704375000016,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 1.0,
+        "confirmation_bias": 1.0,
+        "anchoring_bias": 0.7999999999999999
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 5,
+      "from": "共犯",
+      "to": "心中",
+      "reason": "敵意を遮断し二人で果てる救い",
+      "emotion": "bonding",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.2649396371875002,
+        "serotonin": 0.22394630406249985,
+        "acetylcholine": 0.6787959724999999,
+        "oxytocin": 0.5413232846875,
+        "gaba": 0.14014698343749984,
+        "endorphin": 0.29748840968750023,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 1.0,
+        "confirmation_bias": 1.0,
+        "anchoring_bias": 1.0
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 6,
+      "from": "心中",
+      "to": "永遠",
+      "reason": "誰にも邪魔されぬ絆",
+      "emotion": "bonding",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.29740310273437526,
+        "serotonin": 0.1680755723124998,
+        "acetylcholine": 0.6946591799374998,
+        "oxytocin": 0.561897036390625,
+        "gaba": 0.07393052198437472,
+        "endorphin": 0.36403164554687534,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 1.0,
+        "confirmation_bias": 1.0,
+        "anchoring_bias": 1.0
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 7,
+      "from": "永遠",
+      "to": "呪縛",
+      "reason": "永劫に続く悪意",
+      "emotion": "stress",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.3545680582445316,
+        "serotonin": 0.11657171069921851,
+        "acetylcholine": 0.7200867367718748,
+        "oxytocin": 0.5888908723054688,
+        "gaba": 0.0,
+        "endorphin": 0.46326886983671933,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 1.0,
+        "confirmation_bias": 1.0,
+        "anchoring_bias": 1.0
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 8,
+      "from": "呪縛",
+      "to": "共依存",
+      "reason": "温かさが牙を剥く地獄",
+      "emotion": "stress",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.4355612390987894,
+        "serotonin": 0.04863278240449194,
+        "acetylcholine": 0.7586117559028124,
+        "oxytocin": 0.6287753575668361,
+        "gaba": 0.0,
+        "endorphin": 0.5967755697780085,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 1.0,
+        "confirmation_bias": 1.0,
+        "anchoring_bias": 1.0
+      },
+      "llm": "gemini"
+    }
+  ],
+  "final_state": {
+    "state": {
+      "dopamine": 0.4355612390987894,
+      "serotonin": 0.04863278240449194,
+      "acetylcholine": 0.7586117559028124,
+      "oxytocin": 0.6287753575668361,
+      "gaba": 0.0,
+      "endorphin": 0.5967755697780085,
+      "corruption": 0.0
+    },
+    "biases": {
+      "hostile_attribution_bias": 1.0,
+      "confirmation_bias": 1.0,
+      "anchoring_bias": 1.0
+    },
+    "policy": {
+      "exploration": 0.8048928673691526,
+      "caution": 0.9,
+      "rigidity": 0.9854101652786524,
+      "warmth": 0.8435673482261132,
+      "openness_to_contradiction": 0.0,
+      "verbosity": 0.7177806195493948,
+      "defensiveness": 1.0
+    }
+  }
+}

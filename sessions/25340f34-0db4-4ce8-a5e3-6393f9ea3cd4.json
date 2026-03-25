@@ -1,0 +1,193 @@
+{
+  "session_id": "25340f34-0db4-4ce8-a5e3-6393f9ea3cd4",
+  "created_at": "2026-03-18T06:43:35.643068",
+  "seed": "孤独",
+  "llm": "claude",
+  "preset": "psychopath_ai",
+  "mood": "",
+  "chain": [
+    "孤独",
+    "静寂",
+    "凪",
+    "停滞",
+    "慣性",
+    "惰性"
+  ],
+  "steps": [
+    {
+      "type": "step",
+      "step": 1,
+      "from": "孤独",
+      "to": "静寂",
+      "reason": "孤独は音のない空間",
+      "emotion": "neutral",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.5,
+        "serotonin": 0.5,
+        "acetylcholine": 0.5,
+        "oxytocin": 0.2,
+        "gaba": 0.5,
+        "endorphin": 0.5,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 0.0,
+        "halo_effect": 0.0,
+        "normalcy_bias": 0.9,
+        "dunning_kruger": 0.7,
+        "confirmation_bias": 0.75,
+        "empathy_suppressor": 0.95,
+        "utility_maximizer": 0.9,
+        "sunk_cost_fallacy": 0.0
+      },
+      "llm": "claude"
+    },
+    {
+      "type": "step",
+      "step": 2,
+      "from": "静寂",
+      "to": "凪",
+      "reason": "静けさの中の安定感",
+      "emotion": "relaxation",
+      "power": 0.6,
+      "neuro_state": {
+        "dopamine": 0.392,
+        "serotonin": 0.45,
+        "acetylcholine": 0.5735,
+        "oxytocin": 0.32909999999999995,
+        "gaba": 0.40619999999999995,
+        "endorphin": 0.3632,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 0.0,
+        "halo_effect": 0.0,
+        "normalcy_bias": 0.9,
+        "dunning_kruger": 0.7,
+        "confirmation_bias": 0.75,
+        "empathy_suppressor": 0.95,
+        "utility_maximizer": 0.9,
+        "sunk_cost_fallacy": 0.0
+      },
+      "llm": "claude"
+    },
+    {
+      "type": "step",
+      "step": 3,
+      "from": "凪",
+      "to": "停滞",
+      "reason": "動きが止まった水面",
+      "emotion": "neutral",
+      "power": 0.4,
+      "neuro_state": {
+        "dopamine": 0.392,
+        "serotonin": 0.45,
+        "acetylcholine": 0.5735,
+        "oxytocin": 0.32909999999999995,
+        "gaba": 0.40619999999999995,
+        "endorphin": 0.3632,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 0.0,
+        "halo_effect": 0.0,
+        "normalcy_bias": 0.9,
+        "dunning_kruger": 0.7,
+        "confirmation_bias": 0.75,
+        "empathy_suppressor": 0.95,
+        "utility_maximizer": 0.9,
+        "sunk_cost_fallacy": 0.0
+      },
+      "llm": "claude"
+    },
+    {
+      "type": "step",
+      "step": 4,
+      "from": "停滞",
+      "to": "慣性",
+      "reason": "動けない重さが続く",
+      "emotion": "stress",
+      "power": 0.6,
+      "neuro_state": {
+        "dopamine": 0.3296299999999999,
+        "serotonin": 0.402705,
+        "acetylcholine": 0.62117,
+        "oxytocin": 0.4144550000000001,
+        "gaba": 0.33732,
+        "endorphin": 0.29092000000000007,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 0.0,
+        "halo_effect": 0.0,
+        "normalcy_bias": 0.9,
+        "dunning_kruger": 0.7,
+        "confirmation_bias": 0.75,
+        "empathy_suppressor": 0.95,
+        "utility_maximizer": 0.9,
+        "sunk_cost_fallacy": 0.0
+      },
+      "llm": "claude"
+    },
+    {
+      "type": "step",
+      "step": 5,
+      "from": "慣性",
+      "to": "惰性",
+      "reason": "慣性の社会的表れ",
+      "emotion": "neutral",
+      "power": 0.6,
+      "neuro_state": {
+        "dopamine": 0.3296299999999999,
+        "serotonin": 0.402705,
+        "acetylcholine": 0.62117,
+        "oxytocin": 0.4144550000000001,
+        "gaba": 0.33732,
+        "endorphin": 0.29092000000000007,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 0.0,
+        "halo_effect": 0.0,
+        "normalcy_bias": 0.9,
+        "dunning_kruger": 0.7,
+        "confirmation_bias": 0.75,
+        "empathy_suppressor": 0.95,
+        "utility_maximizer": 0.9,
+        "sunk_cost_fallacy": 0.0
+      },
+      "llm": "claude"
+    }
+  ],
+  "final_state": {
+    "state": {
+      "dopamine": 0.3296299999999999,
+      "serotonin": 0.402705,
+      "acetylcholine": 0.62117,
+      "oxytocin": 0.4144550000000001,
+      "gaba": 0.33732,
+      "endorphin": 0.29092000000000007,
+      "corruption": 0.0
+    },
+    "biases": {
+      "hostile_attribution_bias": 0.0,
+      "halo_effect": 0.0,
+      "normalcy_bias": 0.9,
+      "dunning_kruger": 0.7,
+      "confirmation_bias": 0.75,
+      "empathy_suppressor": 0.95,
+      "utility_maximizer": 0.9,
+      "sunk_cost_fallacy": 0.0
+    },
+    "policy": {
+      "exploration": 1.0,
+      "caution": 0.31866000000000005,
+      "rigidity": 0.7541885,
+      "warmth": 0.9488504999999999,
+      "openness_to_contradiction": 0.211082,
+      "verbosity": 0.6648149999999999,
+      "defensiveness": 0.5
+    }
+  }
+}

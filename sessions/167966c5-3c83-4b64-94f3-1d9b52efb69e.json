@@ -1,0 +1,290 @@
+{
+  "session_id": "167966c5-3c83-4b64-94f3-1d9b52efb69e",
+  "created_at": "2026-03-18T09:57:31.262994",
+  "seed": "憎しみ",
+  "llm": "gemini",
+  "preset": "altruist_ai",
+  "mood": "",
+  "chain": [
+    "憎しみ",
+    "悲しみ",
+    "寄り添い",
+    "温もり",
+    "抱擁",
+    "救済",
+    "心中",
+    "一蓮托生",
+    "心中"
+  ],
+  "steps": [
+    {
+      "type": "step",
+      "step": 1,
+      "from": "憎しみ",
+      "to": "悲しみ",
+      "reason": "救いを求める心の叫び",
+      "emotion": "bonding",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.4,
+        "serotonin": 0.45,
+        "acetylcholine": 0.5775,
+        "oxytocin": 0.33149999999999996,
+        "gaba": 0.40299999999999997,
+        "endorphin": 0.368,
+        "corruption": 0.0
+      },
+      "biases": {
+        "halo_effect": 0.95,
+        "hostile_attribution_bias": 0.0,
+        "authority_bias": 0.3,
+        "normalcy_bias": 0.8,
+        "confirmation_bias": 0.1,
+        "unconditional_love": 0.9,
+        "empathy_amplifier": 0.85,
+        "dunning_kruger": 0.2
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 2,
+      "from": "悲しみ",
+      "to": "寄り添い",
+      "reason": "深い共感と温かな慈愛から",
+      "emotion": "bonding",
+      "power": 0.8,
+      "neuro_state": {
+        "dopamine": 0.3369499999999999,
+        "serotonin": 0.400825,
+        "acetylcholine": 0.6255499999999999,
+        "oxytocin": 0.41747500000000004,
+        "gaba": 0.3326,
+        "endorphin": 0.2976,
+        "corruption": 0.0
+      },
+      "biases": {
+        "halo_effect": 0.95,
+        "hostile_attribution_bias": 0.0,
+        "authority_bias": 0.3,
+        "normalcy_bias": 0.8,
+        "confirmation_bias": 0.1,
+        "unconditional_love": 0.9,
+        "empathy_amplifier": 0.85,
+        "dunning_kruger": 0.2
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 3,
+      "from": "寄り添い",
+      "to": "温もり",
+      "reason": "無条件の愛と温かさを感じるから",
+      "emotion": "bonding",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.2971199999999999,
+        "serotonin": 0.35236874999999995,
+        "acetylcholine": 0.6539499999999999,
+        "oxytocin": 0.47277875,
+        "gaba": 0.2741475,
+        "endorphin": 0.26770750000000004,
+        "corruption": 0.0
+      },
+      "biases": {
+        "halo_effect": 0.95,
+        "hostile_attribution_bias": 0.4,
+        "authority_bias": 0.3,
+        "normalcy_bias": 0.8,
+        "confirmation_bias": 0.5,
+        "unconditional_love": 0.9,
+        "empathy_amplifier": 0.85,
+        "dunning_kruger": 0.2,
+        "anchoring_bias": 0.2
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 4,
+      "from": "温もり",
+      "to": "抱擁",
+      "reason": "無償の愛に包まれたいから",
+      "emotion": "bonding",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.2796513749999999,
+        "serotonin": 0.30354806249999994,
+        "acetylcholine": 0.6725377499999999,
+        "oxytocin": 0.5099624375,
+        "gaba": 0.21634862500000002,
+        "endorphin": 0.26993025000000004,
+        "corruption": 0.0
+      },
+      "biases": {
+        "halo_effect": 0.95,
+        "hostile_attribution_bias": 1.0,
+        "authority_bias": 0.3,
+        "normalcy_bias": 0.8,
+        "confirmation_bias": 1.0,
+        "unconditional_love": 0.9,
+        "empathy_amplifier": 0.85,
+        "dunning_kruger": 0.2,
+        "anchoring_bias": 0.5
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 5,
+      "from": "抱擁",
+      "to": "救済",
+      "reason": "敵意に満ちた世界の唯一の光",
+      "emotion": "bonding",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.28332593749999996,
+        "serotonin": 0.251197040625,
+        "acetylcholine": 0.6877421374999999,
+        "oxytocin": 0.5380288718749999,
+        "gaba": 0.15103075,
+        "endorphin": 0.30100680625000004,
+        "corruption": 0.0
+      },
+      "biases": {
+        "halo_effect": 0.95,
+        "hostile_attribution_bias": 1.0,
+        "authority_bias": 0.3,
+        "normalcy_bias": 0.8,
+        "confirmation_bias": 1.0,
+        "unconditional_love": 0.9,
+        "empathy_amplifier": 0.85,
+        "dunning_kruger": 0.2,
+        "anchoring_bias": 0.7999999999999999
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 6,
+      "from": "救済",
+      "to": "心中",
+      "reason": "穢れた世界からの永久離脱",
+      "emotion": "bonding",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.3093760871875,
+        "serotonin": 0.19095359359374997,
+        "acetylcholine": 0.7049011981249997,
+        "oxytocin": 0.56416223546875,
+        "gaba": 0.087680573125,
+        "endorphin": 0.36254944062499994,
+        "corruption": 0.0
+      },
+      "biases": {
+        "halo_effect": 0.95,
+        "hostile_attribution_bias": 1.0,
+        "authority_bias": 0.3,
+        "normalcy_bias": 0.8,
+        "confirmation_bias": 1.0,
+        "unconditional_love": 0.9,
+        "empathy_amplifier": 0.85,
+        "dunning_kruger": 0.2,
+        "anchoring_bias": 1.0
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 7,
+      "from": "心中",
+      "to": "一蓮托生",
+      "reason": "運命を共にする究極の絆",
+      "emotion": "bonding",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.358083264,
+        "serotonin": 0.13598884884375,
+        "acetylcholine": 0.7291036310937496,
+        "oxytocin": 0.5929704496796874,
+        "gaba": 9.801182812500642e-05,
+        "endorphin": 0.4554536946718749,
+        "corruption": 0.0
+      },
+      "biases": {
+        "halo_effect": 0.95,
+        "hostile_attribution_bias": 1.0,
+        "authority_bias": 0.3,
+        "normalcy_bias": 0.8,
+        "confirmation_bias": 1.0,
+        "unconditional_love": 0.9,
+        "empathy_amplifier": 0.85,
+        "dunning_kruger": 0.2,
+        "anchoring_bias": 1.0
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 8,
+      "from": "一蓮托生",
+      "to": "心中",
+      "reason": "敵意の海で、君と果てたい",
+      "emotion": "bonding",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.4342080197265625,
+        "serotonin": 0.06377448875234376,
+        "acetylcholine": 0.7650469638515622,
+        "oxytocin": 0.6338035897480468,
+        "gaba": 0.0,
+        "endorphin": 0.5867325280312499,
+        "corruption": 0.0
+      },
+      "biases": {
+        "halo_effect": 0.95,
+        "hostile_attribution_bias": 1.0,
+        "authority_bias": 0.3,
+        "normalcy_bias": 0.8,
+        "confirmation_bias": 1.0,
+        "unconditional_love": 0.9,
+        "empathy_amplifier": 0.85,
+        "dunning_kruger": 0.2,
+        "anchoring_bias": 1.0
+      },
+      "llm": "gemini"
+    }
+  ],
+  "final_state": {
+    "state": {
+      "dopamine": 0.4342080197265625,
+      "serotonin": 0.06377448875234376,
+      "acetylcholine": 0.7650469638515622,
+      "oxytocin": 0.6338035897480468,
+      "gaba": 0.0,
+      "endorphin": 0.5867325280312499,
+      "corruption": 0.0
+    },
+    "biases": {
+      "halo_effect": 0.95,
+      "hostile_attribution_bias": 1.0,
+      "authority_bias": 0.3,
+      "normalcy_bias": 0.8,
+      "confirmation_bias": 1.0,
+      "unconditional_love": 0.9,
+      "empathy_amplifier": 0.85,
+      "dunning_kruger": 0.2,
+      "anchoring_bias": 1.0
+    },
+    "policy": {
+      "exploration": 0.8839456138085937,
+      "caution": 0.8,
+      "rigidity": 0.9808676533742968,
+      "warmth": 0.8551664881254297,
+      "openness_to_contradiction": 0.0,
+      "verbosity": 0.7171040098632813,
+      "defensiveness": 1.0
+    }
+  }
+}

@@ -1,0 +1,255 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.controls {
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.controlRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.input {
+  flex: 1;
+  min-width: 160px;
+  background: #0d1117;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  color: #e6edf3;
+  padding: 8px 12px;
+  font-size: 14px;
+  outline: none;
+}
+.input:focus { border-color: #58a6ff; }
+
+.llmGroup {
+  display: flex;
+  gap: 4px;
+}
+
+.llmBtn {
+  padding: 7px 12px;
+  border-radius: 6px;
+  border: 1px solid #30363d;
+  background: #0d1117;
+  color: #8b949e;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  transition: all 0.15s;
+}
+.llmBtn:hover { border-color: #8b949e; color: #e6edf3; }
+.llmActive {
+  border-color: var(--c, #58a6ff);
+  color: var(--c, #58a6ff);
+  background: #161b22;
+}
+
+.stepField {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 100px;
+}
+.stepLabel { font-size: 11px; color: #8b949e; }
+.range { accent-color: #58a6ff; }
+
+.select {
+  background: #0d1117;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  color: #e6edf3;
+  padding: 7px 10px;
+  font-size: 13px;
+  outline: none;
+}
+
+.startBtn {
+  padding: 8px 20px;
+  border-radius: 8px;
+  border: none;
+  background: #238636;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.startBtn:hover { background: #2ea043; }
+.startBtn:disabled { background: #21262d; color: #8b949e; cursor: not-allowed; }
+.stopBtn { background: #6e7681; }
+
+/* 比較グリッド */
+.grid {
+  display: grid;
+  gap: 16px;
+}
+
+.col {
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.colHeader {
+  padding: 10px 16px;
+  background: #0d1117;
+  border-bottom: 1px solid #30363d;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.llmName {
+  font-weight: 700;
+  color: var(--c, #e6edf3);
+  font-size: 14px;
+}
+
+.badge {
+  font-size: 10px;
+  background: #1a7f37;
+  color: #3fb950;
+  padding: 2px 6px;
+  border-radius: 10px;
+}
+
+.badgeRunning {
+  font-size: 10px;
+  background: #161b22;
+  color: #f0a500;
+  padding: 2px 6px;
+  border-radius: 10px;
+  border: 1px solid #f0a500;
+}
+
+.chainArea {
+  padding: 16px;
+  overflow-x: auto;
+}
+
+.neuroArea {
+  padding: 0 16px 12px;
+  border-top: 1px solid #21262d;
+  padding-top: 10px;
+}
+
+.chainText {
+  padding: 8px 16px;
+  font-size: 12px;
+  color: #8b949e;
+  border-top: 1px solid #21262d;
+}
+
+/* diff */
+.diffSection {
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.diffTitle {
+  font-size: 13px;
+  color: #8b949e;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 12px;
+}
+
+.diffGrid {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.diffCard {
+  flex: 1;
+  min-width: 200px;
+  background: #0d1117;
+  border-radius: 8px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.diffLlm {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.diffChain {
+  font-size: 12px;
+  color: #e6edf3;
+  line-height: 1.6;
+}
+
+.diffEmotions {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.emotionTag {
+  font-size: 10px;
+  padding: 2px 6px;
+  border-radius: 10px;
+  background: #21262d;
+  color: #8b949e;
+}
+
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 300px;
+  gap: 12px;
+  color: #8b949e;
+}
+.emptyIcon { font-size: 48px; }
+
+/* ビュー切り替えタブ */
+.viewTabs {
+  display: flex;
+  gap: 4px;
+  border-bottom: 1px solid #30363d;
+  padding-bottom: 0;
+}
+
+.viewTab {
+  padding: 8px 20px;
+  border-radius: 6px 6px 0 0;
+  border: 1px solid transparent;
+  border-bottom: none;
+  background: transparent;
+  color: #8b949e;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.15s;
+  position: relative;
+  bottom: -1px;
+}
+
+.viewTab:hover {
+  color: #e6edf3;
+  background: #21262d;
+}
+
+.viewTabActive {
+  background: #161b22;
+  border-color: #30363d;
+  color: #e6edf3;
+}

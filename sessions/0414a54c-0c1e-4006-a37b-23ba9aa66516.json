@@ -1,0 +1,281 @@
+{
+  "session_id": "0414a54c-0c1e-4006-a37b-23ba9aa66516",
+  "created_at": "2026-03-18T08:51:52.610645",
+  "seed": "愛",
+  "llm": "claude",
+  "preset": "misanthrope_ai",
+  "mood": "",
+  "chain": [
+    "愛",
+    "傷",
+    "壁",
+    "孤立",
+    "安全",
+    "孤独",
+    "壁",
+    "孤立",
+    "静寂"
+  ],
+  "steps": [
+    {
+      "type": "step",
+      "step": 1,
+      "from": "愛",
+      "to": "傷",
+      "reason": "愛は痛みの入口",
+      "emotion": "stress",
+      "power": 0.72,
+      "neuro_state": {
+        "dopamine": 0.4058,
+        "serotonin": 0.45,
+        "acetylcholine": 0.5804,
+        "oxytocin": 0.33324,
+        "gaba": 0.40068,
+        "endorphin": 0.37148000000000003,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 0.95,
+        "confirmation_bias": 0.8,
+        "authority_bias": 0.0,
+        "halo_effect": 0.0,
+        "normalcy_bias": 0.1,
+        "isolation_preference": 0.9,
+        "social_aversion": 0.85
+      },
+      "llm": "claude"
+    },
+    {
+      "type": "step",
+      "step": 2,
+      "from": "傷",
+      "to": "壁",
+      "reason": "傷から身を守るため",
+      "emotion": "stress",
+      "power": 0.72,
+      "neuro_state": {
+        "dopamine": 0.345782,
+        "serotonin": 0.39946200000000004,
+        "acetylcholine": 0.6304879999999999,
+        "oxytocin": 0.42072199999999993,
+        "gaba": 0.327768,
+        "endorphin": 0.30455800000000005,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 0.95,
+        "confirmation_bias": 0.8,
+        "authority_bias": 0.0,
+        "halo_effect": 0.0,
+        "normalcy_bias": 0.1,
+        "isolation_preference": 0.9,
+        "social_aversion": 0.85
+      },
+      "llm": "claude"
+    },
+    {
+      "type": "step",
+      "step": 3,
+      "from": "壁",
+      "to": "孤立",
+      "reason": "遮断・隔絶のイメージ",
+      "emotion": "stress",
+      "power": 0.85,
+      "neuro_state": {
+        "dopamine": 0.3146695,
+        "serotonin": 0.3487658000000001,
+        "acetylcholine": 0.6638481999999999,
+        "oxytocin": 0.4794659,
+        "gaba": 0.26349030000000007,
+        "endorphin": 0.2825789,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 1.0,
+        "confirmation_bias": 1.0,
+        "authority_bias": 0.0,
+        "halo_effect": 0.0,
+        "normalcy_bias": 0.1,
+        "isolation_preference": 0.9,
+        "social_aversion": 0.85,
+        "anchoring_bias": 0.2
+      },
+      "llm": "claude"
+    },
+    {
+      "type": "step",
+      "step": 4,
+      "from": "孤立",
+      "to": "安全",
+      "reason": "孤立が防衛と直結",
+      "emotion": "stress",
+      "power": 0.87,
+      "neuro_state": {
+        "dopamine": 0.30758714499999995,
+        "serotonin": 0.2953606850000001,
+        "acetylcholine": 0.6887132199999998,
+        "oxytocin": 0.5213809250000001,
+        "gaba": 0.19671370000000007,
+        "endorphin": 0.29648712499999996,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 1.0,
+        "confirmation_bias": 1.0,
+        "authority_bias": 0.0,
+        "halo_effect": 0.0,
+        "normalcy_bias": 0.1,
+        "isolation_preference": 0.9,
+        "social_aversion": 0.85,
+        "anchoring_bias": 0.5
+      },
+      "llm": "claude"
+    },
+    {
+      "type": "step",
+      "step": 5,
+      "from": "安全",
+      "to": "孤独",
+      "reason": "一人でいる時だけ安心",
+      "emotion": "stress",
+      "power": 0.7,
+      "neuro_state": {
+        "dopamine": 0.32159029925,
+        "serotonin": 0.23538059050000013,
+        "acetylcholine": 0.7104993249999998,
+        "oxytocin": 0.5550219782500001,
+        "gaba": 0.13420557625000007,
+        "endorphin": 0.34275465274999994,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 1.0,
+        "confirmation_bias": 1.0,
+        "authority_bias": 0.0,
+        "halo_effect": 0.0,
+        "normalcy_bias": 0.1,
+        "isolation_preference": 0.9,
+        "social_aversion": 0.85,
+        "anchoring_bias": 0.7999999999999999
+      },
+      "llm": "claude"
+    },
+    {
+      "type": "step",
+      "step": 6,
+      "from": "孤独",
+      "to": "壁",
+      "reason": "防衛が最大値・外界を遮断",
+      "emotion": "stress",
+      "power": 0.88,
+      "neuro_state": {
+        "dopamine": 0.3614979778375,
+        "serotonin": 0.1670928883625001,
+        "acetylcholine": 0.7374838876999997,
+        "oxytocin": 0.5879351725375002,
+        "gaba": 0.05040696488750007,
+        "endorphin": 0.42279385403749997,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 1.0,
+        "confirmation_bias": 1.0,
+        "authority_bias": 0.0,
+        "halo_effect": 0.0,
+        "normalcy_bias": 0.1,
+        "isolation_preference": 0.9,
+        "social_aversion": 0.85,
+        "anchoring_bias": 1.0
+      },
+      "llm": "claude"
+    },
+    {
+      "type": "step",
+      "step": 7,
+      "from": "壁",
+      "to": "孤立",
+      "reason": "壁に閉ざされた感覚",
+      "emotion": "stress",
+      "power": 0.9,
+      "neuro_state": {
+        "dopamine": 0.43001037352187493,
+        "serotonin": 0.09959201879687511,
+        "acetylcholine": 0.7739146821174997,
+        "oxytocin": 0.6267315486481251,
+        "gaba": 0.0,
+        "endorphin": 0.543775610384375,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 1.0,
+        "confirmation_bias": 1.0,
+        "authority_bias": 0.0,
+        "halo_effect": 0.0,
+        "normalcy_bias": 0.1,
+        "isolation_preference": 0.9,
+        "social_aversion": 0.85,
+        "anchoring_bias": 1.0
+      },
+      "llm": "claude"
+    },
+    {
+      "type": "step",
+      "step": 8,
+      "from": "孤立",
+      "to": "静寂",
+      "reason": "孤立＝安全な沈黙",
+      "emotion": "relaxation",
+      "power": 0.72,
+      "neuro_state": {
+        "dopamine": 0.5037186448640937,
+        "serotonin": 0.020788063060218843,
+        "acetylcholine": 0.8171018122963747,
+        "oxytocin": 0.6703153421871564,
+        "gaba": 0.0,
+        "endorphin": 0.6861975628482814,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 1.0,
+        "confirmation_bias": 1.0,
+        "authority_bias": 0.0,
+        "halo_effect": 0.0,
+        "normalcy_bias": 0.1,
+        "isolation_preference": 0.9,
+        "social_aversion": 0.85,
+        "anchoring_bias": 1.0
+      },
+      "llm": "claude"
+    }
+  ],
+  "final_state": {
+    "state": {
+      "dopamine": 0.5037186448640937,
+      "serotonin": 0.020788063060218843,
+      "acetylcholine": 0.8171018122963747,
+      "oxytocin": 0.6703153421871564,
+      "gaba": 0.0,
+      "endorphin": 0.6861975628482814,
+      "corruption": 0.0
+    },
+    "biases": {
+      "hostile_attribution_bias": 1.0,
+      "confirmation_bias": 1.0,
+      "authority_bias": 0.0,
+      "halo_effect": 0.0,
+      "normalcy_bias": 0.1,
+      "isolation_preference": 0.9,
+      "social_aversion": 0.85,
+      "anchoring_bias": 1.0
+    },
+    "policy": {
+      "exploration": 0.8526030514048655,
+      "caution": 0.9,
+      "rigidity": 0.9937635810819343,
+      "warmth": 0.8476305089297095,
+      "openness_to_contradiction": 0.0,
+      "verbosity": 0.7518593224320469,
+      "defensiveness": 1.0
+    }
+  }
+}

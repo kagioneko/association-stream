@@ -1,0 +1,76 @@
+{
+  "session_id": "9209e3ea-558d-4b56-b1f2-26d6751791e9",
+  "created_at": "2026-03-18T04:19:57.564270",
+  "seed": "春",
+  "llm": "claude",
+  "preset": "",
+  "mood": "",
+  "chain": [
+    "春",
+    "芽吹き",
+    "ぬくもり"
+  ],
+  "steps": [
+    {
+      "type": "step",
+      "step": 1,
+      "from": "春",
+      "to": "芽吹き",
+      "reason": "温かさと開放性から",
+      "emotion": "relaxation",
+      "power": 0.6,
+      "neuro_state": {
+        "dopamine": 0.392,
+        "serotonin": 0.45,
+        "acetylcholine": 0.5735,
+        "oxytocin": 0.32909999999999995,
+        "gaba": 0.40619999999999995,
+        "endorphin": 0.3632,
+        "corruption": 0.0
+      },
+      "biases": {},
+      "llm": "claude"
+    },
+    {
+      "type": "step",
+      "step": 2,
+      "from": "芽吹き",
+      "to": "ぬくもり",
+      "reason": "春の温かさと芽生えが重なる",
+      "emotion": "relaxation",
+      "power": 0.6,
+      "neuro_state": {
+        "dopamine": 0.31762999999999997,
+        "serotonin": 0.402705,
+        "acetylcholine": 0.61517,
+        "oxytocin": 0.410855,
+        "gaba": 0.34212,
+        "endorphin": 0.2837200000000001,
+        "corruption": 0.0
+      },
+      "biases": {},
+      "llm": "claude"
+    }
+  ],
+  "final_state": {
+    "state": {
+      "dopamine": 0.31762999999999997,
+      "serotonin": 0.402705,
+      "acetylcholine": 0.61517,
+      "oxytocin": 0.410855,
+      "gaba": 0.34212,
+      "endorphin": 0.2837200000000001,
+      "corruption": 0.0
+    },
+    "biases": {},
+    "policy": {
+      "exploration": 0.7223409999999999,
+      "caution": 0.67106,
+      "rigidity": 0.37918850000000004,
+      "warmth": 0.9470504999999999,
+      "openness_to_contradiction": 0.661082,
+      "verbosity": 0.6588149999999999,
+      "defensiveness": 0.5
+    }
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "session_id": "25c3153a-850f-4307-9297-4a5d6e75cbca",
+  "created_at": "2026-03-18T04:44:59.318991",
+  "seed": "孤独",
+  "llm": "gemini",
+  "preset": "",
+  "mood": "stress",
+  "chain": [
+    "孤独",
+    "星明かり",
+    "道しるべ",
+    "灯火",
+    "聖域",
+    "不可侵",
+    "聖域",
+    "不可侵",
+    "聖域"
+  ],
+  "steps": [
+    {
+      "type": "step",
+      "step": 1,
+      "from": "孤独",
+      "to": "星明かり",
+      "reason": "遠くから見守る温もり",
+      "emotion": "relaxation",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.36805,
+        "serotonin": 0.3914250000000001,
+        "acetylcholine": 0.6446999999999999,
+        "oxytocin": 0.43092500000000006,
+        "gaba": 0.31120000000000003,
+        "endorphin": 0.32770000000000005,
+        "corruption": 0.0
+      },
+      "biases": {},
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 2,
+      "from": "星明かり",
+      "to": "道しるべ",
+      "reason": "静かに導く温かさ",
+      "emotion": "bonding",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.3337,
+        "serotonin": 0.33452625,
+        "acetylcholine": 0.6773049999999999,
+        "oxytocin": 0.4904912500000001,
+        "gaba": 0.24110750000000003,
+        "endorphin": 0.31107250000000003,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 0.4,
+        "confirmation_bias": 0.4,
+        "anchoring_bias": 0.2
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 3,
+      "from": "道しるべ",
+      "to": "灯火",
+      "reason": "暗闇で温もりを求めるから",
+      "emotion": "bonding",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.32580862499999996,
+        "serotonin": 0.2747799375,
+        "acetylcholine": 0.7015517499999998,
+        "oxytocin": 0.5334265625000001,
+        "gaba": 0.16698062500000005,
+        "endorphin": 0.33169375,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 1.0,
+        "confirmation_bias": 1.0,
+        "anchoring_bias": 0.5
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 4,
+      "from": "灯火",
+      "to": "聖域",
+      "reason": "穢れた外敵を拒む絶対の光",
+      "emotion": "bonding",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.34438776249999997,
+        "serotonin": 0.20771593437500005,
+        "acetylcholine": 0.7246468124999998,
+        "oxytocin": 0.5695092531250001,
+        "gaba": 0.09546578125000005,
+        "endorphin": 0.38854906874999995,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 1.0,
+        "confirmation_bias": 1.0,
+        "anchoring_bias": 0.7999999999999999
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 5,
+      "from": "聖域",
+      "to": "不可侵",
+      "reason": "害意ある他者を拒む壁",
+      "emotion": "stress",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.39168443656249996,
+        "serotonin": 0.13055313015625006,
+        "acetylcholine": 0.7542258143749997,
+        "oxytocin": 0.6060392876562501,
+        "gaba": 0.0,
+        "endorphin": 0.48287694625000005,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 1.0,
+        "confirmation_bias": 1.0,
+        "anchoring_bias": 1.0
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 6,
+      "from": "不可侵",
+      "to": "聖域",
+      "reason": "愛するものを守る絶対の壁",
+      "emotion": "bonding",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.46858673412499996,
+        "serotonin": 0.053418922437500085,
+        "acetylcholine": 0.7937593712187498,
+        "oxytocin": 0.6493194097890627,
+        "gaba": 0.0,
+        "endorphin": 0.6216981757968749,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 1.0,
+        "confirmation_bias": 1.0,
+        "anchoring_bias": 1.0
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 7,
+      "from": "聖域",
+      "to": "不可侵",
+      "reason": "外部の敵意を拒絶するため",
+      "emotion": "bonding",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.5595025864640626,
+        "serotonin": 0.0,
+        "acetylcholine": 0.8509119250890624,
+        "oxytocin": 0.6984449179675783,
+        "gaba": 0.0,
+        "endorphin": 0.778784889865625,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 1.0,
+        "confirmation_bias": 1.0,
+        "anchoring_bias": 1.0,
+        "optimism_bias": 0.4,
+        "halo_effect": 0.3
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 8,
+      "from": "不可侵",
+      "to": "聖域",
+      "reason": "侵されざる絆の防衛線",
+      "emotion": "bonding",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.6635468799899219,
+        "serotonin": 0.0,
+        "acetylcholine": 0.927149480213125,
+        "oxytocin": 0.7609351582455668,
+        "gaba": 0.0,
+        "endorphin": 0.9518033579842579,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 1.0,
+        "confirmation_bias": 1.0,
+        "anchoring_bias": 1.0,
+        "optimism_bias": 1.0,
+        "halo_effect": 1.0,
+        "empathy_bias": 0.6,
+        "authority_bias": 0.2
+      },
+      "llm": "gemini"
+    }
+  ],
+  "final_state": {
+    "state": {
+      "dopamine": 0.6635468799899219,
+      "serotonin": 0.0,
+      "acetylcholine": 0.927149480213125,
+      "oxytocin": 0.7609351582455668,
+      "gaba": 0.0,
+      "endorphin": 0.9518033579842579,
+      "corruption": 0.0
+    },
+    "biases": {
+      "hostile_attribution_bias": 1.0,
+      "confirmation_bias": 1.0,
+      "anchoring_bias": 1.0,
+      "optimism_bias": 1.0,
+      "halo_effect": 1.0,
+      "empathy_bias": 0.8999999999999999,
+      "authority_bias": 0.30000000000000004
+    },
+    "policy": {
+      "exploration": 0.9644828159929453,
+      "caution": 0.9,
+      "rigidity": 1.0,
+      "warmth": 1.0,
+      "openness_to_contradiction": 0.0,
+      "verbosity": 0.831773439994961,
+      "defensiveness": 1.0
+    }
+  }
+}

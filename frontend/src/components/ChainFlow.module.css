@@ -1,0 +1,139 @@
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0;
+  padding: 16px 0;
+}
+
+.node {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.bubble {
+  padding: 8px 16px;
+  border-radius: 20px;
+  background: #161b22;
+  border: 2px solid #30363d;
+  font-size: 16px;
+  font-weight: 600;
+  color: #e6edf3;
+  white-space: nowrap;
+  transition: border-color 0.3s;
+}
+
+.seed {
+  border-color: #58a6ff;
+  background: #0d2447;
+}
+
+.seedLabel {
+  font-size: 10px;
+  color: #58a6ff;
+}
+
+.stepNum {
+  font-size: 10px;
+  color: #8b949e;
+}
+
+.latest .bubble {
+  box-shadow: 0 0 12px var(--accent, #58a6ff);
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { box-shadow: 0 0 8px var(--accent, #58a6ff); }
+  50%       { box-shadow: 0 0 20px var(--accent, #58a6ff); }
+}
+
+.stepGroup {
+  display: flex;
+  align-items: center;
+  gap: 0;
+}
+
+.arrowWrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  width: 80px;
+}
+
+.arrow {
+  width: 60px;
+  height: 2px;
+  background: #30363d;
+  position: relative;
+}
+
+.arrow::after {
+  content: '';
+  position: absolute;
+  right: -6px;
+  top: -4px;
+  width: 0;
+  height: 0;
+  border-top: 5px solid transparent;
+  border-bottom: 5px solid transparent;
+  border-left: 8px solid #30363d;
+}
+
+.arrowPulse {
+  animation: arrowFlash 0.8s ease-in-out infinite;
+}
+
+@keyframes arrowFlash {
+  0%, 100% { opacity: 0.3; }
+  50%       { opacity: 1; }
+}
+
+.arrowLabel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+}
+
+.reason {
+  font-size: 9px;
+  color: #8b949e;
+  max-width: 80px;
+  text-align: center;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.emotion {
+  font-size: 9px;
+  font-weight: 600;
+}
+
+.thinking {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+  min-width: 60px;
+  justify-content: center;
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #8b949e;
+  animation: bounce 1.2s ease-in-out infinite;
+}
+
+.dot:nth-child(2) { animation-delay: 0.2s; }
+.dot:nth-child(3) { animation-delay: 0.4s; }
+
+@keyframes bounce {
+  0%, 80%, 100% { transform: scale(0.8); opacity: 0.5; }
+  40%            { transform: scale(1.2); opacity: 1; }
+}

@@ -1,0 +1,97 @@
+{
+  "session_id": "cd4c1f4f-bed1-4af6-a82c-5c08f9303067",
+  "created_at": "2026-03-18T04:26:29.578200",
+  "seed": "地獄",
+  "llm": "gemini",
+  "preset": "",
+  "mood": "",
+  "chain": [
+    "地獄",
+    "救済",
+    "安らぎ",
+    "陽だまり"
+  ],
+  "steps": [
+    {
+      "type": "step",
+      "step": 1,
+      "from": "地獄",
+      "to": "救済",
+      "reason": "温かさが希望を照らすため",
+      "emotion": "neutral",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.5,
+        "serotonin": 0.5,
+        "acetylcholine": 0.5,
+        "oxytocin": 0.2,
+        "gaba": 0.5,
+        "endorphin": 0.5,
+        "corruption": 0.0
+      },
+      "biases": {},
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 2,
+      "from": "救済",
+      "to": "安らぎ",
+      "reason": "穏やかな均衡と温かさ",
+      "emotion": "relaxation",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.3925,
+        "serotonin": 0.45,
+        "acetylcholine": 0.57375,
+        "oxytocin": 0.32925,
+        "gaba": 0.406,
+        "endorphin": 0.3635,
+        "corruption": 0.0
+      },
+      "biases": {},
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 3,
+      "from": "安らぎ",
+      "to": "陽だまり",
+      "reason": "温かい光に包まれる感覚",
+      "emotion": "relaxation",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.31865000000000004,
+        "serotonin": 0.4025875,
+        "acetylcholine": 0.6157249999999999,
+        "oxytocin": 0.41121249999999987,
+        "gaba": 0.34159999999999996,
+        "endorphin": 0.2844750000000001,
+        "corruption": 0.0
+      },
+      "biases": {},
+      "llm": "gemini"
+    }
+  ],
+  "final_state": {
+    "state": {
+      "dopamine": 0.31865000000000004,
+      "serotonin": 0.4025875,
+      "acetylcholine": 0.6157249999999999,
+      "oxytocin": 0.41121249999999987,
+      "gaba": 0.34159999999999996,
+      "endorphin": 0.2844750000000001,
+      "corruption": 0.0
+    },
+    "biases": {},
+    "policy": {
+      "exploration": 0.723055,
+      "caution": 0.6708,
+      "rigidity": 0.37922375,
+      "warmth": 0.9471587499999998,
+      "openness_to_contradiction": 0.661035,
+      "verbosity": 0.659325,
+      "defensiveness": 0.5
+    }
+  }
+}

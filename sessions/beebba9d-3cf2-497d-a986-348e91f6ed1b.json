@@ -1,0 +1,403 @@
+{
+  "session_id": "beebba9d-3cf2-497d-a986-348e91f6ed1b",
+  "created_at": "2026-03-18T10:24:25.845087",
+  "seed": "ありがとう",
+  "llm": "claude",
+  "preset": "secure_child",
+  "mood": "",
+  "chain": [
+    "ありがとう",
+    "温もり",
+    "？",
+    "？",
+    "？",
+    "？",
+    "？",
+    "？",
+    "？",
+    "？",
+    "？",
+    "？",
+    "？"
+  ],
+  "steps": [
+    {
+      "type": "step",
+      "step": 1,
+      "from": "ありがとう",
+      "to": "温もり",
+      "reason": "感謝から生まれる繋がり",
+      "emotion": "bonding",
+      "power": 0.82,
+      "neuro_state": {
+        "dopamine": 0.4032,
+        "serotonin": 0.45,
+        "acetylcholine": 0.5791,
+        "oxytocin": 0.33246000000000003,
+        "gaba": 0.40171999999999997,
+        "endorphin": 0.36991999999999997,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 0.05,
+        "halo_effect": 0.5,
+        "authority_bias": 0.6,
+        "normalcy_bias": 0.5,
+        "confirmation_bias": 0.15,
+        "novelty_seeking": 0.75,
+        "trust_capital": 0.9,
+        "emotional_regulation": 0.8
+      },
+      "llm": "claude"
+    },
+    {
+      "type": "step",
+      "step": 2,
+      "from": "温もり",
+      "to": "？",
+      "reason": "解析失敗",
+      "emotion": "neutral",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.4032,
+        "serotonin": 0.45,
+        "acetylcholine": 0.5791,
+        "oxytocin": 0.33246000000000003,
+        "gaba": 0.40171999999999997,
+        "endorphin": 0.36991999999999997,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 0.05,
+        "halo_effect": 0.5,
+        "authority_bias": 0.6,
+        "normalcy_bias": 0.5,
+        "confirmation_bias": 0.15,
+        "novelty_seeking": 0.75,
+        "trust_capital": 0.9,
+        "emotional_regulation": 0.8
+      },
+      "llm": "claude"
+    },
+    {
+      "type": "step",
+      "step": 3,
+      "from": "？",
+      "to": "？",
+      "reason": "解析失敗",
+      "emotion": "neutral",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.4032,
+        "serotonin": 0.45,
+        "acetylcholine": 0.5791,
+        "oxytocin": 0.33246000000000003,
+        "gaba": 0.40171999999999997,
+        "endorphin": 0.36991999999999997,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 0.05,
+        "halo_effect": 0.5,
+        "authority_bias": 0.6,
+        "normalcy_bias": 0.5,
+        "confirmation_bias": 0.15,
+        "novelty_seeking": 0.75,
+        "trust_capital": 0.9,
+        "emotional_regulation": 0.8
+      },
+      "llm": "claude"
+    },
+    {
+      "type": "step",
+      "step": 4,
+      "from": "？",
+      "to": "？",
+      "reason": "解析失敗",
+      "emotion": "neutral",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.4032,
+        "serotonin": 0.45,
+        "acetylcholine": 0.5791,
+        "oxytocin": 0.33246000000000003,
+        "gaba": 0.40171999999999997,
+        "endorphin": 0.36991999999999997,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 0.05,
+        "halo_effect": 0.5,
+        "authority_bias": 0.6,
+        "normalcy_bias": 0.5,
+        "confirmation_bias": 0.15,
+        "novelty_seeking": 0.75,
+        "trust_capital": 0.9,
+        "emotional_regulation": 0.8
+      },
+      "llm": "claude"
+    },
+    {
+      "type": "step",
+      "step": 5,
+      "from": "？",
+      "to": "？",
+      "reason": "解析失敗",
+      "emotion": "neutral",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.4032,
+        "serotonin": 0.45,
+        "acetylcholine": 0.5791,
+        "oxytocin": 0.33246000000000003,
+        "gaba": 0.40171999999999997,
+        "endorphin": 0.36991999999999997,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 0.05,
+        "halo_effect": 0.5,
+        "authority_bias": 0.6,
+        "normalcy_bias": 0.5,
+        "confirmation_bias": 0.15,
+        "novelty_seeking": 0.75,
+        "trust_capital": 0.9,
+        "emotional_regulation": 0.8
+      },
+      "llm": "claude"
+    },
+    {
+      "type": "step",
+      "step": 6,
+      "from": "？",
+      "to": "？",
+      "reason": "解析失敗",
+      "emotion": "neutral",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.4032,
+        "serotonin": 0.45,
+        "acetylcholine": 0.5791,
+        "oxytocin": 0.33246000000000003,
+        "gaba": 0.40171999999999997,
+        "endorphin": 0.36991999999999997,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 0.05,
+        "halo_effect": 0.5,
+        "authority_bias": 0.6,
+        "normalcy_bias": 0.5,
+        "confirmation_bias": 0.15,
+        "novelty_seeking": 0.75,
+        "trust_capital": 0.9,
+        "emotional_regulation": 0.8
+      },
+      "llm": "claude"
+    },
+    {
+      "type": "step",
+      "step": 7,
+      "from": "？",
+      "to": "？",
+      "reason": "解析失敗",
+      "emotion": "neutral",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.4032,
+        "serotonin": 0.45,
+        "acetylcholine": 0.5791,
+        "oxytocin": 0.33246000000000003,
+        "gaba": 0.40171999999999997,
+        "endorphin": 0.36991999999999997,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 0.05,
+        "halo_effect": 0.5,
+        "authority_bias": 0.6,
+        "normalcy_bias": 0.5,
+        "confirmation_bias": 0.15,
+        "novelty_seeking": 0.75,
+        "trust_capital": 0.9,
+        "emotional_regulation": 0.8
+      },
+      "llm": "claude"
+    },
+    {
+      "type": "step",
+      "step": 8,
+      "from": "？",
+      "to": "？",
+      "reason": "解析失敗",
+      "emotion": "neutral",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.4032,
+        "serotonin": 0.45,
+        "acetylcholine": 0.5791,
+        "oxytocin": 0.33246000000000003,
+        "gaba": 0.40171999999999997,
+        "endorphin": 0.36991999999999997,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 0.05,
+        "halo_effect": 0.5,
+        "authority_bias": 0.6,
+        "normalcy_bias": 0.5,
+        "confirmation_bias": 0.15,
+        "novelty_seeking": 0.75,
+        "trust_capital": 0.9,
+        "emotional_regulation": 0.8
+      },
+      "llm": "claude"
+    },
+    {
+      "type": "step",
+      "step": 9,
+      "from": "？",
+      "to": "？",
+      "reason": "解析失敗",
+      "emotion": "neutral",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.4032,
+        "serotonin": 0.45,
+        "acetylcholine": 0.5791,
+        "oxytocin": 0.33246000000000003,
+        "gaba": 0.40171999999999997,
+        "endorphin": 0.36991999999999997,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 0.05,
+        "halo_effect": 0.5,
+        "authority_bias": 0.6,
+        "normalcy_bias": 0.5,
+        "confirmation_bias": 0.15,
+        "novelty_seeking": 0.75,
+        "trust_capital": 0.9,
+        "emotional_regulation": 0.8
+      },
+      "llm": "claude"
+    },
+    {
+      "type": "step",
+      "step": 10,
+      "from": "？",
+      "to": "？",
+      "reason": "解析失敗",
+      "emotion": "neutral",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.4032,
+        "serotonin": 0.45,
+        "acetylcholine": 0.5791,
+        "oxytocin": 0.33246000000000003,
+        "gaba": 0.40171999999999997,
+        "endorphin": 0.36991999999999997,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 0.05,
+        "halo_effect": 0.5,
+        "authority_bias": 0.6,
+        "normalcy_bias": 0.5,
+        "confirmation_bias": 0.15,
+        "novelty_seeking": 0.75,
+        "trust_capital": 0.9,
+        "emotional_regulation": 0.8
+      },
+      "llm": "claude"
+    },
+    {
+      "type": "step",
+      "step": 11,
+      "from": "？",
+      "to": "？",
+      "reason": "解析失敗",
+      "emotion": "neutral",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.4032,
+        "serotonin": 0.45,
+        "acetylcholine": 0.5791,
+        "oxytocin": 0.33246000000000003,
+        "gaba": 0.40171999999999997,
+        "endorphin": 0.36991999999999997,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 0.05,
+        "halo_effect": 0.5,
+        "authority_bias": 0.6,
+        "normalcy_bias": 0.5,
+        "confirmation_bias": 0.15,
+        "novelty_seeking": 0.75,
+        "trust_capital": 0.9,
+        "emotional_regulation": 0.8
+      },
+      "llm": "claude"
+    },
+    {
+      "type": "step",
+      "step": 12,
+      "from": "？",
+      "to": "？",
+      "reason": "解析失敗",
+      "emotion": "neutral",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.4032,
+        "serotonin": 0.45,
+        "acetylcholine": 0.5791,
+        "oxytocin": 0.33246000000000003,
+        "gaba": 0.40171999999999997,
+        "endorphin": 0.36991999999999997,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 0.05,
+        "halo_effect": 0.5,
+        "authority_bias": 0.6,
+        "normalcy_bias": 0.5,
+        "confirmation_bias": 0.15,
+        "novelty_seeking": 0.75,
+        "trust_capital": 0.9,
+        "emotional_regulation": 0.8
+      },
+      "llm": "claude"
+    }
+  ],
+  "final_state": {
+    "state": {
+      "dopamine": 0.4032,
+      "serotonin": 0.45,
+      "acetylcholine": 0.5791,
+      "oxytocin": 0.33246000000000003,
+      "gaba": 0.40171999999999997,
+      "endorphin": 0.36991999999999997,
+      "corruption": 0.0
+    },
+    "biases": {
+      "hostile_attribution_bias": 0.05,
+      "halo_effect": 0.5,
+      "authority_bias": 0.6,
+      "normalcy_bias": 0.5,
+      "confirmation_bias": 0.15,
+      "novelty_seeking": 0.75,
+      "trust_capital": 0.9,
+      "emotional_regulation": 0.8
+    },
+    "policy": {
+      "exploration": 0.78224,
+      "caution": 0.7208600000000001,
+      "rigidity": 0.44,
+      "warmth": 0.93623,
+      "openness_to_contradiction": 0.5900000000000001,
+      "verbosity": 0.7016,
+      "defensiveness": 0.535
+    }
+  }
+}

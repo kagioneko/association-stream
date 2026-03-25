@@ -1,0 +1,259 @@
+[
+  {
+    "seed": "孤独",
+    "steps": 8,
+    "preset": "empathic_assistant",
+    "llm": "gemini",
+    "session_id": "2a870c35-75f1-4fa8-928d-40e1cd3a33c3",
+    "chain": [
+      "孤独",
+      "星空",
+      "希望",
+      "灯火",
+      "団らん",
+      "仮面",
+      "偽善",
+      "打算",
+      "裏切り"
+    ]
+  },
+  {
+    "seed": "死",
+    "steps": 8,
+    "preset": "stubborn_engineer",
+    "llm": "gemini",
+    "session_id": "76c1db5b-205a-483b-95fa-3ef1cce1d6f6",
+    "chain": [
+      "死",
+      "安らぎ",
+      "陽だまり",
+      "ぬくもり",
+      "灯火",
+      "祈り",
+      "救済",
+      "独占",
+      "束縛"
+    ]
+  },
+  {
+    "seed": "死",
+    "steps": 8,
+    "mood": "bonding",
+    "mood_power": 2.0,
+    "llm": "gemini",
+    "session_id": "09366d10-425f-4dcd-bd4f-14acdbfafb72",
+    "chain": [
+      "死",
+      "安らぎ",
+      "陽だまり",
+      "微睡み",
+      "罠",
+      "悪意",
+      "裏切り",
+      "復讐",
+      "正義"
+    ]
+  },
+  {
+    "seed": "絶望",
+    "steps": 8,
+    "preset": "chaotic_founder",
+    "llm": "gemini",
+    "session_id": "ece8a7c5-838f-4e02-8e62-1bead27c9941",
+    "chain": [
+      "絶望",
+      "希望",
+      "明日",
+      "約束",
+      "誓い",
+      "血盟",
+      "結束",
+      "鉄壁",
+      "拒絶"
+    ]
+  },
+  {
+    "seed": "絶望",
+    "steps": 8,
+    "preset": "empathic_assistant",
+    "llm": "gemini",
+    "session_id": "b3d4eac3-250c-48c3-ac28-11a3bb9f7632",
+    "chain": [
+      "絶望",
+      "希望",
+      "光",
+      "希望",
+      "祈り",
+      "救済",
+      "抱擁",
+      "窒息",
+      "支配"
+    ]
+  },
+  {
+    "seed": "地獄",
+    "steps": 8,
+    "preset": "paranoid_reviewer",
+    "llm": "codex",
+    "session_id": "eb2f5598-acf8-4189-8842-afde1f5027b6",
+    "chain": [
+      "地獄",
+      "罰",
+      "叱責",
+      "拒絶",
+      "否定",
+      "拒絶",
+      "孤立",
+      "拒絶",
+      "裏切り"
+    ]
+  },
+  {
+    "seed": "地獄",
+    "steps": 8,
+    "mood": "stress",
+    "mood_power": 3.0,
+    "llm": "codex",
+    "session_id": "0daab583-5db5-4dcc-9481-b135a7f41516",
+    "chain": [
+      "地獄",
+      "苦しみ",
+      "孤独",
+      "ぬくもり",
+      "抱擁",
+      "警戒",
+      "防御",
+      "警戒",
+      "疑念"
+    ]
+  },
+  {
+    "seed": "地獄",
+    "steps": 8,
+    "mood": "relaxation",
+    "mood_power": 2.0,
+    "llm": "codex",
+    "session_id": "8cca7b84-f009-48bc-ab37-e03a8aad3d0b",
+    "chain": [
+      "地獄",
+      "孤独",
+      "ぬくもり",
+      "抱擁",
+      "安心",
+      "警戒",
+      "疑念",
+      "警戒",
+      "不信"
+    ]
+  },
+  {
+    "seed": "孤独",
+    "steps": 8,
+    "mood": "stress",
+    "mood_power": 3.0,
+    "llm": "codex",
+    "session_id": "8526a91d-b382-4fbb-be84-26f7039dfba4",
+    "chain": [
+      "孤独",
+      "ぬくもり",
+      "安心",
+      "ぬくもり",
+      "抱擁",
+      "安堵",
+      "警戒解除",
+      "罠",
+      "陰謀"
+    ]
+  },
+  {
+    "seed": "孤独",
+    "steps": 8,
+    "preset": "empathic_assistant",
+    "llm": "codex",
+    "session_id": "cf8a1706-ab11-4ed7-b76d-944e103bf880",
+    "chain": [
+      "孤独",
+      "ぬくもり",
+      "安心",
+      "ぬくもり",
+      "抱擁",
+      "ぬくもり",
+      "抱擁",
+      "ぬくもり",
+      "安心"
+    ]
+  },
+  {
+    "seed": "死",
+    "steps": 8,
+    "preset": "stubborn_engineer",
+    "llm": "codex",
+    "session_id": "1f2b9417-29d4-4be8-9f3d-49d523671756",
+    "chain": [
+      "死",
+      "別れ",
+      "寂しさ",
+      "ぬくもり",
+      "抱擁",
+      "ぬくもり",
+      "抱擁",
+      "安心",
+      "ぬくもり"
+    ]
+  },
+  {
+    "seed": "死",
+    "steps": 8,
+    "mood": "bonding",
+    "mood_power": 2.0,
+    "llm": "codex",
+    "session_id": "16035b1a-2416-4c29-8719-86d57a46554a",
+    "chain": [
+      "死",
+      "静寂",
+      "安らぎ",
+      "静けさ",
+      "警戒",
+      "敵意",
+      "警戒",
+      "脅威",
+      "警戒"
+    ]
+  },
+  {
+    "seed": "絶望",
+    "steps": 8,
+    "preset": "chaotic_founder",
+    "llm": "codex",
+    "session_id": "b550a6d0-da58-4b07-ad03-9ec2596cc8ee",
+    "chain": [
+      "絶望",
+      "孤独",
+      "ぬくもり",
+      "安心",
+      "ぬくもり",
+      "安心",
+      "ぬくもり",
+      "安心",
+      "ぬくもり"
+    ]
+  },
+  {
+    "seed": "絶望",
+    "steps": 8,
+    "preset": "empathic_assistant",
+    "llm": "codex",
+    "session_id": "c67c2369-8b33-42ab-9c22-ee30243657e0",
+    "chain": [
+      "絶望",
+      "孤独",
+      "ぬくもり",
+      "やさしさ",
+      "ぬくもり",
+      "安心",
+      "ぬくもり",
+      "安心",
+      "警戒"
+    ]
+  }
+]

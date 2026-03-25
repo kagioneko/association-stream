@@ -1,0 +1,238 @@
+{
+  "session_id": "09366d10-425f-4dcd-bd4f-14acdbfafb72",
+  "created_at": "2026-03-18T06:44:12.901042",
+  "seed": "死",
+  "llm": "gemini",
+  "preset": "",
+  "mood": "bonding",
+  "chain": [
+    "死",
+    "安らぎ",
+    "陽だまり",
+    "微睡み",
+    "罠",
+    "悪意",
+    "裏切り",
+    "復讐",
+    "正義"
+  ],
+  "steps": [
+    {
+      "type": "step",
+      "step": 1,
+      "from": "死",
+      "to": "安らぎ",
+      "reason": "温かさに満ちた静かな休息",
+      "emotion": "relaxation",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.34204999999999997,
+        "serotonin": 0.3973000000000001,
+        "acetylcholine": 0.62945,
+        "oxytocin": 0.42055,
+        "gaba": 0.32720000000000005,
+        "endorphin": 0.30495000000000005,
+        "corruption": 0.0
+      },
+      "biases": {},
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 2,
+      "from": "安らぎ",
+      "to": "陽だまり",
+      "reason": "温かさに包まれる感覚から",
+      "emotion": "relaxation",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.29651249999999996,
+        "serotonin": 0.34722000000000025,
+        "acetylcholine": 0.654955,
+        "oxytocin": 0.4744475000000001,
+        "gaba": 0.2689575000000001,
+        "endorphin": 0.27349750000000006,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 0.4,
+        "confirmation_bias": 0.4,
+        "anchoring_bias": 0.2
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 3,
+      "from": "陽だまり",
+      "to": "微睡み",
+      "reason": "警戒を忘れる束の間の安息",
+      "emotion": "relaxation",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.27386737499999997,
+        "serotonin": 0.29785462500000026,
+        "acetylcholine": 0.6702104999999999,
+        "oxytocin": 0.509778125,
+        "gaba": 0.21215875000000017,
+        "endorphin": 0.273084375,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 1.0,
+        "confirmation_bias": 1.0,
+        "anchoring_bias": 0.5
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 4,
+      "from": "微睡み",
+      "to": "罠",
+      "reason": "弛緩を誘う悪意の偽装",
+      "emotion": "criticism",
+      "power": 0.8,
+      "neuro_state": {
+        "dopamine": 0.26689954374999986,
+        "serotonin": 0.2460567000000003,
+        "acetylcholine": 0.6788846249999999,
+        "oxytocin": 0.53388333125,
+        "gaba": 0.15121653125000026,
+        "endorphin": 0.2968755062499999,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 1.0,
+        "confirmation_bias": 1.0,
+        "anchoring_bias": 0.7999999999999999
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 5,
+      "from": "罠",
+      "to": "悪意",
+      "reason": "潜む敵意を確信したため",
+      "emotion": "stress",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.2970916490624998,
+        "serotonin": 0.18891354031250032,
+        "acetylcholine": 0.6961236674999998,
+        "oxytocin": 0.5595156196875,
+        "gaba": 0.0889918690625003,
+        "endorphin": 0.3569245853124998,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 1.0,
+        "confirmation_bias": 1.0,
+        "anchoring_bias": 1.0
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 6,
+      "from": "悪意",
+      "to": "裏切り",
+      "reason": "善意の裏に潜む刃",
+      "emotion": "stress",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.3486429991406247,
+        "serotonin": 0.13656762851562537,
+        "acetylcholine": 0.7206629241874997,
+        "oxytocin": 0.5881067149531252,
+        "gaba": 0.002967330953125398,
+        "endorphin": 0.4483878872656247,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 1.0,
+        "confirmation_bias": 1.0,
+        "anchoring_bias": 1.0
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 7,
+      "from": "裏切り",
+      "to": "復讐",
+      "reason": "敵意への唯一の回答",
+      "emotion": "criticism",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.4140014013726558,
+        "serotonin": 0.06653072851640669,
+        "acetylcholine": 0.7507997204093748,
+        "oxytocin": 0.6250850777710939,
+        "gaba": 0.0,
+        "endorphin": 0.5705315429289057,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 1.0,
+        "confirmation_bias": 1.0,
+        "anchoring_bias": 1.0
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 8,
+      "from": "復讐",
+      "to": "正義",
+      "reason": "悪意に対する当然の報い",
+      "emotion": "praise",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.5073812446489449,
+        "serotonin": 0.0,
+        "acetylcholine": 0.8041730427985934,
+        "oxytocin": 0.6717347703944923,
+        "gaba": 0.0,
+        "endorphin": 0.7180344258788665,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 1.0,
+        "confirmation_bias": 1.0,
+        "anchoring_bias": 1.0,
+        "optimism_bias": 0.4,
+        "halo_effect": 0.3
+      },
+      "llm": "gemini"
+    }
+  ],
+  "final_state": {
+    "state": {
+      "dopamine": 0.5073812446489449,
+      "serotonin": 0.0,
+      "acetylcholine": 0.8041730427985934,
+      "oxytocin": 0.6717347703944923,
+      "gaba": 0.0,
+      "endorphin": 0.7180344258788665,
+      "corruption": 0.0
+    },
+    "biases": {
+      "hostile_attribution_bias": 1.0,
+      "confirmation_bias": 1.0,
+      "anchoring_bias": 1.0,
+      "optimism_bias": 0.6000000000000001,
+      "halo_effect": 0.44999999999999996
+    },
+    "policy": {
+      "exploration": 0.8551668712542614,
+      "caution": 0.9,
+      "rigidity": 1.0,
+      "warmth": 0.8358673851972461,
+      "openness_to_contradiction": 0.0,
+      "verbosity": 0.7536906223244724,
+      "defensiveness": 1.0
+    }
+  }
+}

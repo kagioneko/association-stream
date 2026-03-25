@@ -1,0 +1,263 @@
+{
+  "session_id": "ece8a7c5-838f-4e02-8e62-1bead27c9941",
+  "created_at": "2026-03-18T06:48:08.214630",
+  "seed": "絶望",
+  "llm": "gemini",
+  "preset": "chaotic_founder",
+  "mood": "",
+  "chain": [
+    "絶望",
+    "希望",
+    "明日",
+    "約束",
+    "誓い",
+    "血盟",
+    "結束",
+    "鉄壁",
+    "拒絶"
+  ],
+  "steps": [
+    {
+      "type": "step",
+      "step": 1,
+      "from": "絶望",
+      "to": "希望",
+      "reason": "温かさが光を感じさせるため",
+      "emotion": "relaxation",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.3925,
+        "serotonin": 0.45,
+        "acetylcholine": 0.57375,
+        "oxytocin": 0.32925,
+        "gaba": 0.406,
+        "endorphin": 0.3635,
+        "corruption": 0.0
+      },
+      "biases": {
+        "dunning_kruger": 0.7,
+        "normalcy_bias": 0.6,
+        "confirmation_bias": 0.5,
+        "authority_bias": 0.1,
+        "anchoring_bias": 0.2
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 2,
+      "from": "希望",
+      "to": "明日",
+      "reason": "変わらぬ温かさを信じて",
+      "emotion": "bonding",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.32615,
+        "serotonin": 0.4025875,
+        "acetylcholine": 0.6194749999999999,
+        "oxytocin": 0.4134624999999999,
+        "gaba": 0.3385999999999999,
+        "endorphin": 0.2889750000000001,
+        "corruption": 0.0
+      },
+      "biases": {
+        "dunning_kruger": 0.7,
+        "normalcy_bias": 0.6,
+        "confirmation_bias": 0.5,
+        "authority_bias": 0.1,
+        "anchoring_bias": 0.2
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 3,
+      "from": "明日",
+      "to": "約束",
+      "reason": "温かな信頼の証",
+      "emotion": "bonding",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.28509375000000003,
+        "serotonin": 0.35688187499999996,
+        "acetylcholine": 0.64654,
+        "oxytocin": 0.4673956249999998,
+        "gaba": 0.28352249999999996,
+        "endorphin": 0.25505500000000014,
+        "corruption": 0.0
+      },
+      "biases": {
+        "dunning_kruger": 0.7,
+        "normalcy_bias": 0.6,
+        "confirmation_bias": 0.8999999999999999,
+        "authority_bias": 0.1,
+        "anchoring_bias": 0.4,
+        "hostile_attribution_bias": 0.4
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 4,
+      "from": "約束",
+      "to": "誓い",
+      "reason": "永遠に守り抜く確信",
+      "emotion": "bonding",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.26509650000000007,
+        "serotonin": 0.31146496874999996,
+        "acetylcholine": 0.663400875,
+        "oxytocin": 0.5028214062499998,
+        "gaba": 0.23054406249999995,
+        "endorphin": 0.2517759375000001,
+        "corruption": 0.0
+      },
+      "biases": {
+        "dunning_kruger": 0.7,
+        "normalcy_bias": 0.6,
+        "confirmation_bias": 1.0,
+        "authority_bias": 0.1,
+        "anchoring_bias": 0.7,
+        "hostile_attribution_bias": 1.0
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 5,
+      "from": "誓い",
+      "to": "血盟",
+      "reason": "外敵を拒む狂信的な結合",
+      "emotion": "bonding",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.26459439687500014,
+        "serotonin": 0.26358554531249995,
+        "acetylcholine": 0.67624803125,
+        "oxytocin": 0.5284919703124998,
+        "gaba": 0.17200014062499996,
+        "endorphin": 0.2751948625000001,
+        "corruption": 0.0
+      },
+      "biases": {
+        "dunning_kruger": 0.7,
+        "normalcy_bias": 0.6,
+        "confirmation_bias": 1.0,
+        "authority_bias": 0.1,
+        "anchoring_bias": 0.9999999999999999,
+        "hostile_attribution_bias": 1.0
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 6,
+      "from": "血盟",
+      "to": "結束",
+      "reason": "裏切りは死で償う",
+      "emotion": "bonding",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.2842909440625001,
+        "serotonin": 0.20941615726562496,
+        "acetylcholine": 0.6901021540625,
+        "oxytocin": 0.5512742422656248,
+        "gaba": 0.11709844703124993,
+        "endorphin": 0.3259913614062501,
+        "corruption": 0.0
+      },
+      "biases": {
+        "dunning_kruger": 0.7,
+        "normalcy_bias": 0.6,
+        "confirmation_bias": 1.0,
+        "authority_bias": 0.1,
+        "anchoring_bias": 1.0,
+        "hostile_attribution_bias": 1.0
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 7,
+      "from": "結束",
+      "to": "鉄壁",
+      "reason": "外敵を拒み、内を護る絆",
+      "emotion": "bonding",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.3238953488671876,
+        "serotonin": 0.14718965290234373,
+        "acetylcholine": 0.709620169203125,
+        "oxytocin": 0.5754547649570312,
+        "gaba": 0.041534266687499904,
+        "endorphin": 0.4040757200781252,
+        "corruption": 0.0
+      },
+      "biases": {
+        "dunning_kruger": 0.7,
+        "normalcy_bias": 0.6,
+        "confirmation_bias": 1.0,
+        "authority_bias": 0.1,
+        "anchoring_bias": 1.0,
+        "hostile_attribution_bias": 1.0
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 8,
+      "from": "鉄壁",
+      "to": "拒絶",
+      "reason": "敵意ある他者を完全に遮断する",
+      "emotion": "criticism",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.37865481683750013,
+        "serotonin": 0.08798424630859367,
+        "acetylcholine": 0.7339552591773437,
+        "oxytocin": 0.6037361981408204,
+        "gaba": 0.0,
+        "endorphin": 0.5118527146691408,
+        "corruption": 0.0
+      },
+      "biases": {
+        "dunning_kruger": 0.7,
+        "normalcy_bias": 0.6,
+        "confirmation_bias": 1.0,
+        "authority_bias": 0.1,
+        "anchoring_bias": 1.0,
+        "hostile_attribution_bias": 1.0
+      },
+      "llm": "gemini"
+    }
+  ],
+  "final_state": {
+    "state": {
+      "dopamine": 0.37865481683750013,
+      "serotonin": 0.08798424630859367,
+      "acetylcholine": 0.7339552591773437,
+      "oxytocin": 0.6037361981408204,
+      "gaba": 0.0,
+      "endorphin": 0.5118527146691408,
+      "corruption": 0.0
+    },
+    "biases": {
+      "dunning_kruger": 0.7,
+      "normalcy_bias": 0.6,
+      "confirmation_bias": 1.0,
+      "authority_bias": 0.1,
+      "anchoring_bias": 1.0,
+      "hostile_attribution_bias": 1.0
+    },
+    "policy": {
+      "exploration": 1.0,
+      "caution": 0.55,
+      "rigidity": 0.9736047261074219,
+      "warmth": 0.8546586468555664,
+      "openness_to_contradiction": 0.0,
+      "verbosity": 0.6893274084187501,
+      "defensiveness": 1.0
+    }
+  }
+}

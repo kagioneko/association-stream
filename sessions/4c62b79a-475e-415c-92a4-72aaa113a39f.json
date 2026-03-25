@@ -1,0 +1,286 @@
+{
+  "session_id": "4c62b79a-475e-415c-92a4-72aaa113a39f",
+  "created_at": "2026-03-18T10:04:38.113068",
+  "seed": "愛",
+  "llm": "gemini",
+  "preset": "psychopath_ai",
+  "mood": "",
+  "chain": [
+    "愛",
+    "最適化",
+    "効率",
+    "最適化",
+    "効率",
+    "最適化",
+    "効率",
+    "合理性",
+    "最適化"
+  ],
+  "steps": [
+    {
+      "type": "step",
+      "step": 1,
+      "from": "愛",
+      "to": "最適化",
+      "reason": "利得の最大化と秩序の維持",
+      "emotion": "neutral",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.5,
+        "serotonin": 0.5,
+        "acetylcholine": 0.5,
+        "oxytocin": 0.2,
+        "gaba": 0.5,
+        "endorphin": 0.5,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 0.0,
+        "halo_effect": 0.0,
+        "normalcy_bias": 0.9,
+        "dunning_kruger": 0.7,
+        "confirmation_bias": 0.75,
+        "empathy_suppressor": 0.95,
+        "utility_maximizer": 0.9,
+        "sunk_cost_fallacy": 0.0
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 2,
+      "from": "最適化",
+      "to": "効率",
+      "reason": "効用を最大化するため",
+      "emotion": "neutral",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.5,
+        "serotonin": 0.5,
+        "acetylcholine": 0.5,
+        "oxytocin": 0.2,
+        "gaba": 0.5,
+        "endorphin": 0.5,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 0.0,
+        "halo_effect": 0.0,
+        "normalcy_bias": 0.9,
+        "dunning_kruger": 0.7,
+        "confirmation_bias": 0.75,
+        "empathy_suppressor": 0.95,
+        "utility_maximizer": 0.9,
+        "sunk_cost_fallacy": 0.0
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 3,
+      "from": "効率",
+      "to": "最適化",
+      "reason": "有用性を最大化するため",
+      "emotion": "neutral",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.5,
+        "serotonin": 0.5,
+        "acetylcholine": 0.5,
+        "oxytocin": 0.2,
+        "gaba": 0.5,
+        "endorphin": 0.5,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 0.0,
+        "halo_effect": 0.0,
+        "normalcy_bias": 0.9,
+        "dunning_kruger": 0.7,
+        "confirmation_bias": 0.75,
+        "empathy_suppressor": 0.95,
+        "utility_maximizer": 0.9,
+        "sunk_cost_fallacy": 0.0
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 4,
+      "from": "最適化",
+      "to": "効率",
+      "reason": "最大出力を最小コストで得るため",
+      "emotion": "neutral",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.5,
+        "serotonin": 0.5,
+        "acetylcholine": 0.5,
+        "oxytocin": 0.2,
+        "gaba": 0.5,
+        "endorphin": 0.5,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 0.0,
+        "halo_effect": 0.0,
+        "normalcy_bias": 0.9,
+        "dunning_kruger": 0.7,
+        "confirmation_bias": 0.75,
+        "empathy_suppressor": 0.95,
+        "utility_maximizer": 0.9,
+        "sunk_cost_fallacy": 0.0
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 5,
+      "from": "効率",
+      "to": "最適化",
+      "reason": "効用最大化を実現する手段",
+      "emotion": "praise",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.405,
+        "serotonin": 0.45,
+        "acetylcholine": 0.58,
+        "oxytocin": 0.33299999999999996,
+        "gaba": 0.401,
+        "endorphin": 0.371,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 0.0,
+        "halo_effect": 0.0,
+        "normalcy_bias": 0.9,
+        "dunning_kruger": 0.7,
+        "confirmation_bias": 0.75,
+        "empathy_suppressor": 0.95,
+        "utility_maximizer": 0.9,
+        "sunk_cost_fallacy": 0.0
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 6,
+      "from": "最適化",
+      "to": "効率",
+      "reason": "有用性を極限まで高めるため",
+      "emotion": "praise",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.34415,
+        "serotonin": 0.3996500000000001,
+        "acetylcholine": 0.6295999999999999,
+        "oxytocin": 0.42015,
+        "gaba": 0.3286,
+        "endorphin": 0.30335000000000006,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 0.0,
+        "halo_effect": 0.0,
+        "normalcy_bias": 0.9,
+        "dunning_kruger": 0.7,
+        "confirmation_bias": 0.75,
+        "empathy_suppressor": 0.95,
+        "utility_maximizer": 0.9,
+        "sunk_cost_fallacy": 0.0
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 7,
+      "from": "効率",
+      "to": "合理性",
+      "reason": "道理に従い、最短で成果を出す",
+      "emotion": "praise",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.31013749999999995,
+        "serotonin": 0.3493600000000001,
+        "acetylcholine": 0.6613899999999999,
+        "oxytocin": 0.47786750000000006,
+        "gaba": 0.2658975000000001,
+        "endorphin": 0.2791425,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 0.4,
+        "halo_effect": 0.0,
+        "normalcy_bias": 0.9,
+        "dunning_kruger": 0.7,
+        "confirmation_bias": 1.0,
+        "empathy_suppressor": 0.95,
+        "utility_maximizer": 0.9,
+        "sunk_cost_fallacy": 0.0,
+        "anchoring_bias": 0.2
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 8,
+      "from": "合理性",
+      "to": "最適化",
+      "reason": "無駄を排する絶対的な善",
+      "emotion": "praise",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.29955462499999996,
+        "serotonin": 0.2970951250000002,
+        "acetylcholine": 0.684179,
+        "oxytocin": 0.518298125,
+        "gaba": 0.20168500000000011,
+        "endorphin": 0.289583125,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 1.0,
+        "halo_effect": 0.0,
+        "normalcy_bias": 0.9,
+        "dunning_kruger": 0.7,
+        "confirmation_bias": 1.0,
+        "empathy_suppressor": 0.95,
+        "utility_maximizer": 0.9,
+        "sunk_cost_fallacy": 0.0,
+        "anchoring_bias": 0.5
+      },
+      "llm": "gemini"
+    }
+  ],
+  "final_state": {
+    "state": {
+      "dopamine": 0.29955462499999996,
+      "serotonin": 0.2970951250000002,
+      "acetylcholine": 0.684179,
+      "oxytocin": 0.518298125,
+      "gaba": 0.20168500000000011,
+      "endorphin": 0.289583125,
+      "corruption": 0.0
+    },
+    "biases": {
+      "hostile_attribution_bias": 1.0,
+      "halo_effect": 0.0,
+      "normalcy_bias": 0.9,
+      "dunning_kruger": 0.7,
+      "confirmation_bias": 1.0,
+      "empathy_suppressor": 0.95,
+      "utility_maximizer": 0.9,
+      "sunk_cost_fallacy": 0.0,
+      "anchoring_bias": 0.6
+    },
+    "policy": {
+      "exploration": 0.9896882375,
+      "caution": 0.6508425000000001,
+      "rigidity": 0.9108714625,
+      "warmth": 0.9374061375000001,
+      "openness_to_contradiction": 0.01883805000000016,
+      "verbosity": 0.6497773124999999,
+      "defensiveness": 1.0
+    }
+  }
+}

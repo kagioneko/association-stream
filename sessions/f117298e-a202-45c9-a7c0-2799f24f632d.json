@@ -1,0 +1,281 @@
+{
+  "session_id": "f117298e-a202-45c9-a7c0-2799f24f632d",
+  "created_at": "2026-03-18T09:42:42.724824",
+  "seed": "愛",
+  "llm": "gemini",
+  "preset": "yandere_ai",
+  "mood": "",
+  "chain": [
+    "愛",
+    "執着",
+    "離さない",
+    "独占",
+    "あなた",
+    "すべて",
+    "あなた",
+    "心臓",
+    "鼓動"
+  ],
+  "steps": [
+    {
+      "type": "step",
+      "step": 1,
+      "from": "愛",
+      "to": "執着",
+      "reason": "永遠に繋ぎ止めておきたい",
+      "emotion": "bonding",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.4,
+        "serotonin": 0.45,
+        "acetylcholine": 0.5775,
+        "oxytocin": 0.33149999999999996,
+        "gaba": 0.40299999999999997,
+        "endorphin": 0.368,
+        "corruption": 0.0
+      },
+      "biases": {
+        "obsessive_attachment": 0.95,
+        "hostile_attribution_bias": 0.7,
+        "confirmation_bias": 0.85,
+        "authority_bias": 0.0,
+        "halo_effect": 0.9,
+        "separation_anxiety": 0.9,
+        "normalcy_bias": 0.0
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 2,
+      "from": "執着",
+      "to": "離さない",
+      "reason": "離れるのが怖いから",
+      "emotion": "bonding",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.33394999999999997,
+        "serotonin": 0.400825,
+        "acetylcholine": 0.62405,
+        "oxytocin": 0.416575,
+        "gaba": 0.33379999999999993,
+        "endorphin": 0.2958,
+        "corruption": 0.0
+      },
+      "biases": {
+        "obsessive_attachment": 0.95,
+        "hostile_attribution_bias": 0.7,
+        "confirmation_bias": 0.85,
+        "authority_bias": 0.0,
+        "halo_effect": 0.9,
+        "separation_anxiety": 0.9,
+        "normalcy_bias": 0.0
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 3,
+      "from": "離さない",
+      "to": "独占",
+      "reason": "誰にも渡したくない",
+      "emotion": "bonding",
+      "power": 0.95,
+      "neuro_state": {
+        "dopamine": 0.2985,
+        "serotonin": 0.35307375,
+        "acetylcholine": 0.6543699999999998,
+        "oxytocin": 0.47288375000000005,
+        "gaba": 0.2742675,
+        "endorphin": 0.26767750000000007,
+        "corruption": 0.0
+      },
+      "biases": {
+        "obsessive_attachment": 0.95,
+        "hostile_attribution_bias": 1.0,
+        "confirmation_bias": 1.0,
+        "authority_bias": 0.0,
+        "halo_effect": 0.9,
+        "separation_anxiety": 0.9,
+        "normalcy_bias": 0.0,
+        "anchoring_bias": 0.2
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 4,
+      "from": "独占",
+      "to": "あなた",
+      "reason": "私だけのものにしたいから",
+      "emotion": "bonding",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.280768875,
+        "serotonin": 0.3040138125,
+        "acetylcholine": 0.6730507499999999,
+        "oxytocin": 0.5101746875000002,
+        "gaba": 0.21645062500000006,
+        "endorphin": 0.27005625000000005,
+        "corruption": 0.0
+      },
+      "biases": {
+        "obsessive_attachment": 0.95,
+        "hostile_attribution_bias": 1.0,
+        "confirmation_bias": 1.0,
+        "authority_bias": 0.0,
+        "halo_effect": 0.9,
+        "separation_anxiety": 0.9,
+        "normalcy_bias": 0.0,
+        "anchoring_bias": 0.5
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 5,
+      "from": "あなた",
+      "to": "すべて",
+      "reason": "執着と盲信の対象",
+      "emotion": "bonding",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.28427273749999993,
+        "serotonin": 0.251469628125,
+        "acetylcholine": 0.6883281875,
+        "oxytocin": 0.5383174343750001,
+        "gaba": 0.15104312500000003,
+        "endorphin": 0.30128618125,
+        "corruption": 0.0
+      },
+      "biases": {
+        "obsessive_attachment": 0.95,
+        "hostile_attribution_bias": 1.0,
+        "confirmation_bias": 1.0,
+        "authority_bias": 0.0,
+        "halo_effect": 0.9,
+        "separation_anxiety": 0.9,
+        "normalcy_bias": 0.0,
+        "anchoring_bias": 0.7999999999999999
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 6,
+      "from": "すべて",
+      "to": "あなた",
+      "reason": "貴方だけが私の世界の全て",
+      "emotion": "bonding",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.31023767593749996,
+        "serotonin": 0.19104981671875002,
+        "acetylcholine": 0.7055512606250001,
+        "oxytocin": 0.56451666859375,
+        "gaba": 0.08754549812500001,
+        "endorphin": 0.3630055006249999,
+        "corruption": 0.0
+      },
+      "biases": {
+        "obsessive_attachment": 0.95,
+        "hostile_attribution_bias": 1.0,
+        "confirmation_bias": 1.0,
+        "authority_bias": 0.0,
+        "halo_effect": 0.9,
+        "separation_anxiety": 0.9,
+        "normalcy_bias": 0.0,
+        "anchoring_bias": 1.0
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 7,
+      "from": "あなた",
+      "to": "心臓",
+      "reason": "無ければ死ぬ執着の対象",
+      "emotion": "bonding",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.35894361937499997,
+        "serotonin": 0.13589734734375003,
+        "acetylcholine": 0.7298204522187501,
+        "oxytocin": 0.5933956819609376,
+        "gaba": 0.0,
+        "endorphin": 0.456135390859375,
+        "corruption": 0.0
+      },
+      "biases": {
+        "obsessive_attachment": 0.95,
+        "hostile_attribution_bias": 1.0,
+        "confirmation_bias": 1.0,
+        "authority_bias": 0.0,
+        "halo_effect": 0.9,
+        "separation_anxiety": 0.9,
+        "normalcy_bias": 0.0,
+        "anchoring_bias": 1.0
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 8,
+      "from": "心臓",
+      "to": "鼓動",
+      "reason": "貴方を感じ続けたいから",
+      "emotion": "bonding",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.4351079260421875,
+        "serotonin": 0.0635257237835938,
+        "acetylcholine": 0.7658463080203126,
+        "oxytocin": 0.634292877307422,
+        "gaba": 0.0,
+        "endorphin": 0.5876459500546874,
+        "corruption": 0.0
+      },
+      "biases": {
+        "obsessive_attachment": 0.95,
+        "hostile_attribution_bias": 1.0,
+        "confirmation_bias": 1.0,
+        "authority_bias": 0.0,
+        "halo_effect": 0.9,
+        "separation_anxiety": 0.9,
+        "normalcy_bias": 0.0,
+        "anchoring_bias": 1.0
+      },
+      "llm": "gemini"
+    }
+  ],
+  "final_state": {
+    "state": {
+      "dopamine": 0.4351079260421875,
+      "serotonin": 0.0635257237835938,
+      "acetylcholine": 0.7658463080203126,
+      "oxytocin": 0.634292877307422,
+      "gaba": 0.0,
+      "endorphin": 0.5876459500546874,
+      "corruption": 0.0
+    },
+    "biases": {
+      "obsessive_attachment": 0.95,
+      "hostile_attribution_bias": 1.0,
+      "confirmation_bias": 1.0,
+      "authority_bias": 0.0,
+      "halo_effect": 0.9,
+      "separation_anxiety": 0.9,
+      "normalcy_bias": 0.0,
+      "anchoring_bias": 1.0
+    },
+    "policy": {
+      "exploration": 0.8045755482295313,
+      "caution": 0.9,
+      "rigidity": 0.9809422828649219,
+      "warmth": 0.8552618729238672,
+      "openness_to_contradiction": 0.0,
+      "verbosity": 0.7175539630210938,
+      "defensiveness": 1.0
+    }
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "session_id": "eb2f5598-acf8-4189-8842-afde1f5027b6",
+  "created_at": "2026-03-18T06:52:47.246342",
+  "seed": "地獄",
+  "llm": "codex",
+  "preset": "paranoid_reviewer",
+  "mood": "",
+  "chain": [
+    "地獄",
+    "罰",
+    "叱責",
+    "拒絶",
+    "否定",
+    "拒絶",
+    "孤立",
+    "拒絶",
+    "裏切り"
+  ],
+  "steps": [
+    {
+      "type": "step",
+      "step": 1,
+      "from": "地獄",
+      "to": "罰",
+      "reason": "警戒心が強いため",
+      "emotion": "stress",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.4025,
+        "serotonin": 0.45,
+        "acetylcholine": 0.57875,
+        "oxytocin": 0.33225,
+        "gaba": 0.402,
+        "endorphin": 0.36950000000000005,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 0.8,
+        "confirmation_bias": 0.6,
+        "authority_bias": 0.1,
+        "halo_effect": 0.2,
+        "dunning_kruger": 0.3
+      },
+      "llm": "codex"
+    },
+    {
+      "type": "step",
+      "step": 2,
+      "from": "罰",
+      "to": "叱責",
+      "reason": "防衛的で緊張が高い",
+      "emotion": "stress",
+      "power": 0.72,
+      "neuro_state": {
+        "dopamine": 0.34235,
+        "serotonin": 0.4002375000000001,
+        "acetylcholine": 0.628475,
+        "oxytocin": 0.41935249999999996,
+        "gaba": 0.32988000000000006,
+        "endorphin": 0.301555,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 0.8,
+        "confirmation_bias": 0.6,
+        "authority_bias": 0.1,
+        "halo_effect": 0.2,
+        "dunning_kruger": 0.3
+      },
+      "llm": "codex"
+    },
+    {
+      "type": "step",
+      "step": 3,
+      "from": "叱責",
+      "to": "拒絶",
+      "reason": "攻撃と受け取りやすい",
+      "emotion": "stress",
+      "power": 0.78,
+      "neuro_state": {
+        "dopamine": 0.30970074999999997,
+        "serotonin": 0.35044137500000005,
+        "acetylcholine": 0.6608679999999998,
+        "oxytocin": 0.477330125,
+        "gaba": 0.26719050000000005,
+        "endorphin": 0.277583,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 1.0,
+        "confirmation_bias": 1.0,
+        "authority_bias": 0.1,
+        "halo_effect": 0.2,
+        "dunning_kruger": 0.3,
+        "anchoring_bias": 0.2
+      },
+      "llm": "codex"
+    },
+    {
+      "type": "step",
+      "step": 4,
+      "from": "拒絶",
+      "to": "否定",
+      "reason": "自分を退ける感覚",
+      "emotion": "stress",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.29610849999999994,
+        "serotonin": 0.29842064375000005,
+        "acetylcholine": 0.6822595749999998,
+        "oxytocin": 0.51686643125,
+        "gaba": 0.20453961250000005,
+        "endorphin": 0.2859600875,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 1.0,
+        "confirmation_bias": 1.0,
+        "authority_bias": 0.1,
+        "halo_effect": 0.2,
+        "dunning_kruger": 0.3,
+        "anchoring_bias": 0.5
+      },
+      "llm": "codex"
+    },
+    {
+      "type": "step",
+      "step": 5,
+      "from": "否定",
+      "to": "拒絶",
+      "reason": "否定を攻撃と解釈",
+      "emotion": "stress",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.30526420437499996,
+        "serotonin": 0.24154363656250008,
+        "acetylcholine": 0.7009904762499997,
+        "oxytocin": 0.5480086515625,
+        "gaba": 0.13208992812500006,
+        "endorphin": 0.3256543624999999,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 1.0,
+        "confirmation_bias": 1.0,
+        "authority_bias": 0.1,
+        "halo_effect": 0.2,
+        "dunning_kruger": 0.3,
+        "anchoring_bias": 0.7999999999999999
+      },
+      "llm": "codex"
+    },
+    {
+      "type": "step",
+      "step": 6,
+      "from": "拒絶",
+      "to": "孤立",
+      "reason": "拒まれ距離を感じる",
+      "emotion": "stress",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.3390667083124999,
+        "serotonin": 0.17487141432812514,
+        "acetylcholine": 0.7227332853124996,
+        "oxytocin": 0.5782879608281251,
+        "gaba": 0.0594136651562501,
+        "endorphin": 0.39932325603124996,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 1.0,
+        "confirmation_bias": 1.0,
+        "authority_bias": 0.1,
+        "halo_effect": 0.2,
+        "dunning_kruger": 0.3,
+        "anchoring_bias": 1.0
+      },
+      "llm": "codex"
+    },
+    {
+      "type": "step",
+      "step": 7,
+      "from": "孤立",
+      "to": "拒絶",
+      "reason": "孤立の原因に見える",
+      "emotion": "stress",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.39854248173593737,
+        "serotonin": 0.11177036659531266,
+        "acetylcholine": 0.7530489532156244,
+        "oxytocin": 0.6126923342601563,
+        "gaba": 0.0,
+        "endorphin": 0.5090418514906249,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 1.0,
+        "confirmation_bias": 1.0,
+        "authority_bias": 0.1,
+        "halo_effect": 0.2,
+        "dunning_kruger": 0.3,
+        "anchoring_bias": 1.0
+      },
+      "llm": "codex"
+    },
+    {
+      "type": "step",
+      "step": 8,
+      "from": "拒絶",
+      "to": "裏切り",
+      "reason": "敵意を感じやすい",
+      "emotion": "stress",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.4812931532866404,
+        "serotonin": 0.03645750486734393,
+        "acetylcholine": 0.797252491216718,
+        "oxytocin": 0.6572009277383204,
+        "gaba": 0.0,
+        "endorphin": 0.6511141255427342,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 1.0,
+        "confirmation_bias": 1.0,
+        "authority_bias": 0.1,
+        "halo_effect": 0.2,
+        "dunning_kruger": 0.3,
+        "anchoring_bias": 1.0
+      },
+      "llm": "codex"
+    }
+  ],
+  "final_state": {
+    "state": {
+      "dopamine": 0.4812931532866404,
+      "serotonin": 0.03645750486734393,
+      "acetylcholine": 0.797252491216718,
+      "oxytocin": 0.6572009277383204,
+      "gaba": 0.0,
+      "endorphin": 0.6511141255427342,
+      "corruption": 0.0
+    },
+    "biases": {
+      "hostile_attribution_bias": 1.0,
+      "confirmation_bias": 1.0,
+      "authority_bias": 0.1,
+      "halo_effect": 0.2,
+      "dunning_kruger": 0.3,
+      "anchoring_bias": 1.0
+    },
+    "policy": {
+      "exploration": 0.9569052073006482,
+      "caution": 0.75,
+      "rigidity": 0.9890627485397968,
+      "warmth": 0.8504749667895666,
+      "openness_to_contradiction": 0.0,
+      "verbosity": 0.7406465766433202,
+      "defensiveness": 1.0
+    }
+  }
+}

@@ -1,0 +1,199 @@
+.root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  color: #8b949e;
+  font-size: 16px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 24px;
+  background: #161b22;
+  border-bottom: 1px solid #30363d;
+}
+
+.headerLeft {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo { font-size: 22px; }
+
+.title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #e6edf3;
+}
+
+.homeLink {
+  font-size: 13px;
+  color: #58a6ff;
+  text-decoration: none;
+}
+.homeLink:hover { text-decoration: underline; }
+
+.main {
+  flex: 1;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 32px 24px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 10px;
+  padding: 16px;
+}
+
+.metaItem {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.metaLabel {
+  font-size: 10px;
+  color: #8b949e;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.metaValue {
+  font-size: 15px;
+  font-weight: 600;
+  color: #e6edf3;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sectionTitle {
+  font-size: 13px;
+  color: #8b949e;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.chainScroll {
+  overflow-x: auto;
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 10px;
+  padding: 16px;
+}
+
+.chainFull {
+  font-size: 14px;
+  color: #8b949e;
+  line-height: 2;
+}
+
+/* ステップ詳細 */
+.stepList {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.stepRow {
+  display: grid;
+  grid-template-columns: 32px 200px 1fr 80px 200px;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  background: #161b22;
+  border-radius: 6px;
+  border: 1px solid #21262d;
+}
+
+.stepNum {
+  font-size: 11px;
+  color: #8b949e;
+  font-variant-numeric: tabular-nums;
+}
+
+.stepWords {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.fromWord {
+  font-size: 13px;
+  color: #8b949e;
+}
+
+.arrow {
+  color: #30363d;
+  font-size: 12px;
+}
+
+.toWord {
+  font-size: 14px;
+  font-weight: 600;
+  color: #e6edf3;
+}
+
+.stepReasonBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.stepReasonLabel {
+  font-size: 9px;
+  color: #6e7681;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.stepReason {
+  font-size: 12px;
+  color: #8b949e;
+  font-style: italic;
+}
+
+.stepEmotion {
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 10px;
+  background: #21262d;
+  color: #8b949e;
+  text-align: center;
+}
+
+[data-emotion="praise"]     { color: #f0c040; }
+[data-emotion="bonding"]    { color: #ce93d8; }
+[data-emotion="relaxation"] { color: #4caf50; }
+[data-emotion="stress"]     { color: #ef5350; }
+[data-emotion="criticism"]  { color: #ff7043; }
+
+.finalNeuro {
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 10px;
+  padding: 16px;
+  max-width: 400px;
+}

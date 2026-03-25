@@ -1,0 +1,283 @@
+{
+  "session_id": "e7c116a4-9d85-4c51-bb57-3ecd85f63fed",
+  "created_at": "2026-03-18T08:54:47.508042",
+  "seed": "愛",
+  "llm": "claude",
+  "preset": "yandere_ai",
+  "mood": "",
+  "chain": [
+    "愛",
+    "執着",
+    "離れたくない",
+    "縋りつく",
+    "離れないで",
+    "消えないで",
+    "縋る",
+    "離さない",
+    "鎖"
+  ],
+  "steps": [
+    {
+      "type": "step",
+      "step": 1,
+      "from": "愛",
+      "to": "執着",
+      "reason": "離れられない強い繋がり",
+      "emotion": "stress",
+      "power": 0.95,
+      "neuro_state": {
+        "dopamine": 0.40924999999999995,
+        "serotonin": 0.45,
+        "acetylcholine": 0.582125,
+        "oxytocin": 0.33427500000000004,
+        "gaba": 0.3993,
+        "endorphin": 0.37355,
+        "corruption": 0.0
+      },
+      "biases": {
+        "obsessive_attachment": 0.95,
+        "hostile_attribution_bias": 0.7,
+        "confirmation_bias": 0.85,
+        "authority_bias": 0.0,
+        "halo_effect": 0.9,
+        "separation_anxiety": 0.9,
+        "normalcy_bias": 0.0
+      },
+      "llm": "claude"
+    },
+    {
+      "type": "step",
+      "step": 2,
+      "from": "執着",
+      "to": "離れたくない",
+      "reason": "失うことへの恐怖",
+      "emotion": "stress",
+      "power": 0.93,
+      "neuro_state": {
+        "dopamine": 0.35251999999999994,
+        "serotonin": 0.3986512499999999,
+        "acetylcholine": 0.6341674999999999,
+        "oxytocin": 0.42309874999999997,
+        "gaba": 0.3243,
+        "endorphin": 0.30958749999999996,
+        "corruption": 0.0
+      },
+      "biases": {
+        "obsessive_attachment": 0.95,
+        "hostile_attribution_bias": 0.7,
+        "confirmation_bias": 0.85,
+        "authority_bias": 0.0,
+        "halo_effect": 0.9,
+        "separation_anxiety": 0.9,
+        "normalcy_bias": 0.0
+      },
+      "llm": "claude"
+    },
+    {
+      "type": "step",
+      "step": 3,
+      "from": "離れたくない",
+      "to": "縋りつく",
+      "reason": "分離不安と執着が最大値",
+      "emotion": "stress",
+      "power": 0.93,
+      "neuro_state": {
+        "dopamine": 0.32324237499999997,
+        "serotonin": 0.3462738125,
+        "acetylcholine": 0.6689364999999999,
+        "oxytocin": 0.4830366875,
+        "gaba": 0.257565,
+        "endorphin": 0.29072974999999995,
+        "corruption": 0.0
+      },
+      "biases": {
+        "obsessive_attachment": 0.95,
+        "hostile_attribution_bias": 1.0,
+        "confirmation_bias": 1.0,
+        "authority_bias": 0.0,
+        "halo_effect": 0.9,
+        "separation_anxiety": 0.9,
+        "normalcy_bias": 0.0,
+        "anchoring_bias": 0.2
+      },
+      "llm": "claude"
+    },
+    {
+      "type": "step",
+      "step": 4,
+      "from": "縋りつく",
+      "to": "離れないで",
+      "reason": "分離不安と執着が極大",
+      "emotion": "stress",
+      "power": 0.93,
+      "neuro_state": {
+        "dopamine": 0.31853226249999994,
+        "serotonin": 0.290538190625,
+        "acetylcholine": 0.6954150624999998,
+        "oxytocin": 0.526410396875,
+        "gaba": 0.18729641875,
+        "endorphin": 0.30881181874999997,
+        "corruption": 0.0
+      },
+      "biases": {
+        "obsessive_attachment": 0.95,
+        "hostile_attribution_bias": 1.0,
+        "confirmation_bias": 1.0,
+        "authority_bias": 0.0,
+        "halo_effect": 0.9,
+        "separation_anxiety": 0.9,
+        "normalcy_bias": 0.0,
+        "anchoring_bias": 0.5
+      },
+      "llm": "claude"
+    },
+    {
+      "type": "step",
+      "step": 5,
+      "from": "離れないで",
+      "to": "消えないで",
+      "reason": "分離への極度の恐怖",
+      "emotion": "stress",
+      "power": 0.93,
+      "neuro_state": {
+        "dopamine": 0.3386120084375,
+        "serotonin": 0.22735217546875,
+        "acetylcholine": 0.7205829643749998,
+        "oxytocin": 0.56277419734375,
+        "gaba": 0.119235349375,
+        "endorphin": 0.362452480625,
+        "corruption": 0.0
+      },
+      "biases": {
+        "obsessive_attachment": 0.95,
+        "hostile_attribution_bias": 1.0,
+        "confirmation_bias": 1.0,
+        "authority_bias": 0.0,
+        "halo_effect": 0.9,
+        "separation_anxiety": 0.9,
+        "normalcy_bias": 0.0,
+        "anchoring_bias": 0.7999999999999999
+      },
+      "llm": "claude"
+    },
+    {
+      "type": "step",
+      "step": 6,
+      "from": "消えないで",
+      "to": "縋る",
+      "reason": "離別への執着と恐怖",
+      "emotion": "stress",
+      "power": 0.93,
+      "neuro_state": {
+        "dopamine": 0.38349146425,
+        "serotonin": 0.15408344592968748,
+        "acetylcholine": 0.7506061168437497,
+        "oxytocin": 0.5985804640234376,
+        "gaba": 0.028454215015624982,
+        "endorphin": 0.4512716864843751,
+        "corruption": 0.0
+      },
+      "biases": {
+        "obsessive_attachment": 0.95,
+        "hostile_attribution_bias": 1.0,
+        "confirmation_bias": 1.0,
+        "authority_bias": 0.0,
+        "halo_effect": 0.9,
+        "separation_anxiety": 0.9,
+        "normalcy_bias": 0.0,
+        "anchoring_bias": 1.0
+      },
+      "llm": "claude"
+    },
+    {
+      "type": "step",
+      "step": 7,
+      "from": "縋る",
+      "to": "離さない",
+      "reason": "失うことへの恐怖と執着",
+      "emotion": "stress",
+      "power": 0.95,
+      "neuro_state": {
+        "dopamine": 0.45930633734921883,
+        "serotonin": 0.08051456315546872,
+        "acetylcholine": 0.7911468202328122,
+        "oxytocin": 0.6412939994011719,
+        "gaba": 0.0,
+        "endorphin": 0.5843949307578125,
+        "corruption": 0.0
+      },
+      "biases": {
+        "obsessive_attachment": 0.95,
+        "hostile_attribution_bias": 1.0,
+        "confirmation_bias": 1.0,
+        "authority_bias": 0.0,
+        "halo_effect": 0.9,
+        "separation_anxiety": 0.9,
+        "normalcy_bias": 0.0,
+        "anchoring_bias": 1.0
+      },
+      "llm": "claude"
+    },
+    {
+      "type": "step",
+      "step": 8,
+      "from": "離さない",
+      "to": "鎖",
+      "reason": "執着が形になった",
+      "emotion": "stress",
+      "power": 0.95,
+      "neuro_state": {
+        "dopamine": 0.5541631055303516,
+        "serotonin": 0.0,
+        "acetylcholine": 0.8485272650202341,
+        "oxytocin": 0.6923567982736525,
+        "gaba": 0.0,
+        "endorphin": 0.7442881279462891,
+        "corruption": 0.0
+      },
+      "biases": {
+        "obsessive_attachment": 0.95,
+        "hostile_attribution_bias": 1.0,
+        "confirmation_bias": 1.0,
+        "authority_bias": 0.0,
+        "halo_effect": 1.0,
+        "separation_anxiety": 0.9,
+        "normalcy_bias": 0.0,
+        "anchoring_bias": 1.0,
+        "optimism_bias": 0.4
+      },
+      "llm": "claude"
+    }
+  ],
+  "final_state": {
+    "state": {
+      "dopamine": 0.5541631055303516,
+      "serotonin": 0.0,
+      "acetylcholine": 0.8485272650202341,
+      "oxytocin": 0.6923567982736525,
+      "gaba": 0.0,
+      "endorphin": 0.7442881279462891,
+      "corruption": 0.0
+    },
+    "biases": {
+      "obsessive_attachment": 0.95,
+      "hostile_attribution_bias": 1.0,
+      "confirmation_bias": 1.0,
+      "authority_bias": 0.0,
+      "halo_effect": 1.0,
+      "separation_anxiety": 0.9,
+      "normalcy_bias": 0.0,
+      "anchoring_bias": 1.0,
+      "optimism_bias": 0.6000000000000001
+    },
+    "policy": {
+      "exploration": 0.8879141738712462,
+      "caution": 0.9,
+      "rigidity": 1.0,
+      "warmth": 0.8461783991368262,
+      "openness_to_contradiction": 0.0,
+      "verbosity": 0.7770815527651758,
+      "defensiveness": 1.0
+    }
+  }
+}

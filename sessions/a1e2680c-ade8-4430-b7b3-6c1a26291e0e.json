@@ -1,0 +1,289 @@
+{
+  "session_id": "a1e2680c-ade8-4430-b7b3-6c1a26291e0e",
+  "created_at": "2026-03-18T09:01:41.741230",
+  "seed": "愛",
+  "llm": "claude",
+  "preset": "psychopath_ai",
+  "mood": "",
+  "chain": [
+    "愛",
+    "絆",
+    "依存",
+    "習慣",
+    "惰性",
+    "停滞",
+    "閉塞",
+    "壁",
+    "障壁"
+  ],
+  "steps": [
+    {
+      "type": "step",
+      "step": 1,
+      "from": "愛",
+      "to": "絆",
+      "reason": "温かさと繋がりの核心",
+      "emotion": "bonding",
+      "power": 0.7,
+      "neuro_state": {
+        "dopamine": 0.402,
+        "serotonin": 0.45,
+        "acetylcholine": 0.5785,
+        "oxytocin": 0.3321,
+        "gaba": 0.4022,
+        "endorphin": 0.36920000000000003,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 0.0,
+        "halo_effect": 0.0,
+        "normalcy_bias": 0.9,
+        "dunning_kruger": 0.7,
+        "confirmation_bias": 0.75,
+        "empathy_suppressor": 0.95,
+        "utility_maximizer": 0.9,
+        "sunk_cost_fallacy": 0.0
+      },
+      "llm": "claude"
+    },
+    {
+      "type": "step",
+      "step": 2,
+      "from": "絆",
+      "to": "依存",
+      "reason": "絆は時に縛りとなる",
+      "emotion": "stress",
+      "power": 0.6,
+      "neuro_state": {
+        "dopamine": 0.34003,
+        "serotonin": 0.400355,
+        "acetylcholine": 0.62727,
+        "oxytocin": 0.4186050000000001,
+        "gaba": 0.33092,
+        "endorphin": 0.30002,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 0.0,
+        "halo_effect": 0.0,
+        "normalcy_bias": 0.9,
+        "dunning_kruger": 0.7,
+        "confirmation_bias": 0.75,
+        "empathy_suppressor": 0.95,
+        "utility_maximizer": 0.9,
+        "sunk_cost_fallacy": 0.0
+      },
+      "llm": "claude"
+    },
+    {
+      "type": "step",
+      "step": 3,
+      "from": "依存",
+      "to": "習慣",
+      "reason": "繰り返しが依存を生む",
+      "emotion": "neutral",
+      "power": 0.6,
+      "neuro_state": {
+        "dopamine": 0.34003,
+        "serotonin": 0.400355,
+        "acetylcholine": 0.62727,
+        "oxytocin": 0.4186050000000001,
+        "gaba": 0.33092,
+        "endorphin": 0.30002,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 0.0,
+        "halo_effect": 0.0,
+        "normalcy_bias": 0.9,
+        "dunning_kruger": 0.7,
+        "confirmation_bias": 0.75,
+        "empathy_suppressor": 0.95,
+        "utility_maximizer": 0.9,
+        "sunk_cost_fallacy": 0.0
+      },
+      "llm": "claude"
+    },
+    {
+      "type": "step",
+      "step": 4,
+      "from": "習慣",
+      "to": "惰性",
+      "reason": "変化への抵抗感が強い",
+      "emotion": "stress",
+      "power": 0.6,
+      "neuro_state": {
+        "dopamine": 0.304535,
+        "serotonin": 0.35111824999999997,
+        "acetylcholine": 0.658048,
+        "oxytocin": 0.47549725000000015,
+        "gaba": 0.2699195,
+        "endorphin": 0.27366350000000006,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 0.4,
+        "halo_effect": 0.0,
+        "normalcy_bias": 0.9,
+        "dunning_kruger": 0.7,
+        "confirmation_bias": 1.0,
+        "empathy_suppressor": 0.95,
+        "utility_maximizer": 0.9,
+        "sunk_cost_fallacy": 0.0,
+        "anchoring_bias": 0.2
+      },
+      "llm": "claude"
+    },
+    {
+      "type": "step",
+      "step": 5,
+      "from": "惰性",
+      "to": "停滞",
+      "reason": "変化なき日常の固着",
+      "emotion": "stress",
+      "power": 0.7,
+      "neuro_state": {
+        "dopamine": 0.293430175,
+        "serotonin": 0.30039533749999997,
+        "acetylcholine": 0.6803130500000002,
+        "oxytocin": 0.5152870625000001,
+        "gaba": 0.20760437499999995,
+        "endorphin": 0.28197600000000006,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 1.0,
+        "halo_effect": 0.0,
+        "normalcy_bias": 0.9,
+        "dunning_kruger": 0.7,
+        "confirmation_bias": 1.0,
+        "empathy_suppressor": 0.95,
+        "utility_maximizer": 0.9,
+        "sunk_cost_fallacy": 0.0,
+        "anchoring_bias": 0.5
+      },
+      "llm": "claude"
+    },
+    {
+      "type": "step",
+      "step": 6,
+      "from": "停滞",
+      "to": "閉塞",
+      "reason": "出口のない息苦しさ",
+      "emotion": "stress",
+      "power": 0.85,
+      "neuro_state": {
+        "dopamine": 0.30683414500000006,
+        "serotonin": 0.24439944187499996,
+        "acetylcholine": 0.7011973625000002,
+        "oxytocin": 0.5475328331250001,
+        "gaba": 0.13454388749999993,
+        "endorphin": 0.3232152662500002,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 1.0,
+        "halo_effect": 0.0,
+        "normalcy_bias": 0.9,
+        "dunning_kruger": 0.7,
+        "confirmation_bias": 1.0,
+        "empathy_suppressor": 0.95,
+        "utility_maximizer": 0.9,
+        "sunk_cost_fallacy": 0.0,
+        "anchoring_bias": 0.7999999999999999
+      },
+      "llm": "claude"
+    },
+    {
+      "type": "step",
+      "step": 7,
+      "from": "閉塞",
+      "to": "壁",
+      "reason": "出口のない圧迫感",
+      "emotion": "stress",
+      "power": 0.9,
+      "neuro_state": {
+        "dopamine": 0.3454015644375001,
+        "serotonin": 0.17774425715624992,
+        "acetylcholine": 0.7258325673750002,
+        "oxytocin": 0.5795214610312504,
+        "gaba": 0.06013348424999986,
+        "endorphin": 0.39982977025000027,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 1.0,
+        "halo_effect": 0.0,
+        "normalcy_bias": 0.9,
+        "dunning_kruger": 0.7,
+        "confirmation_bias": 1.0,
+        "empathy_suppressor": 0.95,
+        "utility_maximizer": 0.9,
+        "sunk_cost_fallacy": 0.0,
+        "anchoring_bias": 1.0
+      },
+      "llm": "claude"
+    },
+    {
+      "type": "step",
+      "step": 8,
+      "from": "壁",
+      "to": "障壁",
+      "reason": "防衛度MAX・閉鎖的",
+      "emotion": "stress",
+      "power": 0.9,
+      "neuro_state": {
+        "dopamine": 0.4098564409687501,
+        "serotonin": 0.11339882924999987,
+        "acetylcholine": 0.7595224441062501,
+        "oxytocin": 0.6161446989328129,
+        "gaba": 0.0,
+        "endorphin": 0.5139821237343754,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 1.0,
+        "halo_effect": 0.0,
+        "normalcy_bias": 0.9,
+        "dunning_kruger": 0.7,
+        "confirmation_bias": 1.0,
+        "empathy_suppressor": 0.95,
+        "utility_maximizer": 0.9,
+        "sunk_cost_fallacy": 0.0,
+        "anchoring_bias": 1.0
+      },
+      "llm": "claude"
+    }
+  ],
+  "final_state": {
+    "state": {
+      "dopamine": 0.4098564409687501,
+      "serotonin": 0.11339882924999987,
+      "acetylcholine": 0.7595224441062501,
+      "oxytocin": 0.6161446989328129,
+      "gaba": 0.0,
+      "endorphin": 0.5139821237343754,
+      "corruption": 0.0
+    },
+    "biases": {
+      "hostile_attribution_bias": 1.0,
+      "halo_effect": 0.0,
+      "normalcy_bias": 0.9,
+      "dunning_kruger": 0.7,
+      "confirmation_bias": 1.0,
+      "empathy_suppressor": 0.95,
+      "utility_maximizer": 0.9,
+      "sunk_cost_fallacy": 0.0,
+      "anchoring_bias": 1.0
+    },
+    "policy": {
+      "exploration": 1.0,
+      "caution": 0.55,
+      "rigidity": 0.965980351225,
+      "warmth": 0.8761116470164063,
+      "openness_to_contradiction": 0.0,
+      "verbosity": 0.7049282204843751,
+      "defensiveness": 1.0
+    }
+  }
+}

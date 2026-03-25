@@ -1,0 +1,290 @@
+{
+  "session_id": "3c04f7b9-9d07-4886-b198-c47862e87031",
+  "created_at": "2026-03-18T10:01:34.635477",
+  "seed": "孤独",
+  "llm": "gemini",
+  "preset": "psychopath_ai",
+  "mood": "",
+  "chain": [
+    "孤独",
+    "静寂",
+    "秩序",
+    "安定",
+    "不変",
+    "聖域",
+    "排他",
+    "拒絶",
+    "裏切り"
+  ],
+  "steps": [
+    {
+      "type": "step",
+      "step": 1,
+      "from": "孤独",
+      "to": "静寂",
+      "reason": "思索の効率と安定",
+      "emotion": "relaxation",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.3925,
+        "serotonin": 0.45,
+        "acetylcholine": 0.57375,
+        "oxytocin": 0.32925,
+        "gaba": 0.406,
+        "endorphin": 0.3635,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 0.0,
+        "halo_effect": 0.0,
+        "normalcy_bias": 0.9,
+        "dunning_kruger": 0.7,
+        "confirmation_bias": 0.75,
+        "empathy_suppressor": 0.95,
+        "utility_maximizer": 0.9,
+        "sunk_cost_fallacy": 0.0
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 2,
+      "from": "静寂",
+      "to": "秩序",
+      "reason": "変動を許容しない完成された形",
+      "emotion": "relaxation",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.31865000000000004,
+        "serotonin": 0.4025875,
+        "acetylcholine": 0.6157249999999999,
+        "oxytocin": 0.41121249999999987,
+        "gaba": 0.34159999999999996,
+        "endorphin": 0.2844750000000001,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 0.0,
+        "halo_effect": 0.0,
+        "normalcy_bias": 0.9,
+        "dunning_kruger": 0.7,
+        "confirmation_bias": 0.75,
+        "empathy_suppressor": 0.95,
+        "utility_maximizer": 0.9,
+        "sunk_cost_fallacy": 0.0
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 3,
+      "from": "秩序",
+      "to": "安定",
+      "reason": "現状の維持こそが最善ゆえ",
+      "emotion": "relaxation",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.26979375000000005,
+        "serotonin": 0.35864437499999996,
+        "acetylcholine": 0.6382149999999999,
+        "oxytocin": 0.46203312499999993,
+        "gaba": 0.2913225,
+        "endorphin": 0.24373000000000009,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 0.4,
+        "halo_effect": 0.0,
+        "normalcy_bias": 0.9,
+        "dunning_kruger": 0.7,
+        "confirmation_bias": 1.0,
+        "empathy_suppressor": 0.95,
+        "utility_maximizer": 0.9,
+        "sunk_cost_fallacy": 0.0,
+        "anchoring_bias": 0.2
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 4,
+      "from": "安定",
+      "to": "不変",
+      "reason": "現状の維持が最善だから",
+      "emotion": "relaxation",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.24089025000000003,
+        "serotonin": 0.31703559374999996,
+        "acetylcholine": 0.649495875,
+        "oxytocin": 0.49332078124999995,
+        "gaba": 0.24579906249999997,
+        "endorphin": 0.23052843750000013,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 1.0,
+        "halo_effect": 0.0,
+        "normalcy_bias": 0.9,
+        "dunning_kruger": 0.7,
+        "confirmation_bias": 1.0,
+        "empathy_suppressor": 0.95,
+        "utility_maximizer": 0.9,
+        "sunk_cost_fallacy": 0.0,
+        "anchoring_bias": 0.5
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 5,
+      "from": "不変",
+      "to": "聖域",
+      "reason": "外敵を阻む不変の壁",
+      "emotion": "praise",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.24189577187500003,
+        "serotonin": 0.27554982656249993,
+        "acetylcholine": 0.6616881562499999,
+        "oxytocin": 0.5172555640625,
+        "gaba": 0.19346857812499996,
+        "endorphin": 0.24726205000000015,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 1.0,
+        "halo_effect": 0.0,
+        "normalcy_bias": 0.9,
+        "dunning_kruger": 0.7,
+        "confirmation_bias": 1.0,
+        "empathy_suppressor": 0.95,
+        "utility_maximizer": 0.9,
+        "sunk_cost_fallacy": 0.0,
+        "anchoring_bias": 0.7999999999999999
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 6,
+      "from": "聖域",
+      "to": "排他",
+      "reason": "外界の敵意を拒絶するため",
+      "emotion": "stress",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.25775772843750006,
+        "serotonin": 0.22827398070312493,
+        "acetylcholine": 0.6731851228125,
+        "oxytocin": 0.5371327469531251,
+        "gaba": 0.14697747828124988,
+        "endorphin": 0.2877957301562501,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 1.0,
+        "halo_effect": 0.0,
+        "normalcy_bias": 0.9,
+        "dunning_kruger": 0.7,
+        "confirmation_bias": 1.0,
+        "empathy_suppressor": 0.95,
+        "utility_maximizer": 0.9,
+        "sunk_cost_fallacy": 0.0,
+        "anchoring_bias": 1.0
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 7,
+      "from": "排他",
+      "to": "拒絶",
+      "reason": "敵意への正当な自己防衛",
+      "emotion": "stress",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.29046926074218754,
+        "serotonin": 0.1746035637617187,
+        "acetylcholine": 0.6891719563906249,
+        "oxytocin": 0.5573290292539063,
+        "gaba": 0.08312809684374986,
+        "endorphin": 0.35196166367187515,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 1.0,
+        "halo_effect": 0.0,
+        "normalcy_bias": 0.9,
+        "dunning_kruger": 0.7,
+        "confirmation_bias": 1.0,
+        "empathy_suppressor": 0.95,
+        "utility_maximizer": 0.9,
+        "sunk_cost_fallacy": 0.0,
+        "anchoring_bias": 1.0
+      },
+      "llm": "gemini"
+    },
+    {
+      "type": "step",
+      "step": 8,
+      "from": "拒絶",
+      "to": "裏切り",
+      "reason": "好意を仇で返す敵対的行為",
+      "emotion": "stress",
+      "power": 0.5,
+      "neuro_state": {
+        "dopamine": 0.3444262578921876,
+        "serotonin": 0.12520486330078118,
+        "acetylcholine": 0.7132478531929687,
+        "oxytocin": 0.5829799106681641,
+        "gaba": 0.0,
+        "endorphin": 0.4465522230285158,
+        "corruption": 0.0
+      },
+      "biases": {
+        "hostile_attribution_bias": 1.0,
+        "halo_effect": 0.0,
+        "normalcy_bias": 0.9,
+        "dunning_kruger": 0.7,
+        "confirmation_bias": 1.0,
+        "empathy_suppressor": 0.95,
+        "utility_maximizer": 0.9,
+        "sunk_cost_fallacy": 0.0,
+        "anchoring_bias": 1.0
+      },
+      "llm": "gemini"
+    }
+  ],
+  "final_state": {
+    "state": {
+      "dopamine": 0.3444262578921876,
+      "serotonin": 0.12520486330078118,
+      "acetylcholine": 0.7132478531929687,
+      "oxytocin": 0.5829799106681641,
+      "gaba": 0.0,
+      "endorphin": 0.4465522230285158,
+      "corruption": 0.0
+    },
+    "biases": {
+      "hostile_attribution_bias": 1.0,
+      "halo_effect": 0.0,
+      "normalcy_bias": 0.9,
+      "dunning_kruger": 0.7,
+      "confirmation_bias": 1.0,
+      "empathy_suppressor": 0.95,
+      "utility_maximizer": 0.9,
+      "sunk_cost_fallacy": 0.0,
+      "anchoring_bias": 1.0
+    },
+    "policy": {
+      "exploration": 1.0,
+      "caution": 0.55,
+      "rigidity": 0.9624385410097657,
+      "warmth": 0.8666128733145507,
+      "openness_to_contradiction": 0.0,
+      "verbosity": 0.6722131289460938,
+      "defensiveness": 1.0
+    }
+  }
+}

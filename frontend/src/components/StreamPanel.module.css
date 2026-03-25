@@ -1,0 +1,184 @@
+.root {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.sidebar {
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  position: sticky;
+  top: 80px;
+}
+
+.sideTitle {
+  font-size: 14px;
+  font-weight: 600;
+  color: #8b949e;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.label {
+  font-size: 12px;
+  color: #8b949e;
+}
+
+.input, .select {
+  background: #0d1117;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  color: #e6edf3;
+  padding: 8px 10px;
+  font-size: 14px;
+  width: 100%;
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.input:focus, .select:focus {
+  border-color: #58a6ff;
+}
+
+.range {
+  width: 100%;
+  accent-color: #58a6ff;
+}
+
+.llmGroup {
+  display: flex;
+  gap: 4px;
+}
+
+.llmBtn {
+  flex: 1;
+  padding: 6px 4px;
+  border-radius: 6px;
+  border: 1px solid #30363d;
+  background: #0d1117;
+  color: #8b949e;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  transition: all 0.15s;
+}
+
+.llmBtn:hover {
+  border-color: #8b949e;
+  color: #e6edf3;
+}
+
+.llmActive {
+  border-color: var(--c, #58a6ff);
+  color: var(--c, #58a6ff);
+  background: #161b22;
+}
+
+.startBtn {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  background: #238636;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.startBtn:hover { background: #2ea043; }
+.startBtn:disabled { background: #21262d; color: #8b949e; cursor: not-allowed; }
+
+.stopBtn {
+  background: #b62324;
+}
+.stopBtn:hover { background: #da3633; }
+
+.neuroSection {
+  border-top: 1px solid #30363d;
+  padding-top: 12px;
+}
+
+.neuroTitle {
+  font-size: 11px;
+  color: #8b949e;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 8px;
+}
+
+/* メインエリア */
+.main {
+  min-height: 400px;
+}
+
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 300px;
+  gap: 12px;
+  color: #8b949e;
+}
+
+.emptyIcon {
+  font-size: 48px;
+}
+
+/* サマリー */
+.summary {
+  margin-top: 24px;
+  padding: 16px;
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 8px;
+}
+
+.summaryChain {
+  font-size: 14px;
+  color: #e6edf3;
+  line-height: 1.8;
+  margin-bottom: 12px;
+}
+
+.shareRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.shareLabel {
+  font-size: 12px;
+  color: #8b949e;
+}
+
+.shareLink {
+  font-size: 12px;
+  color: #58a6ff;
+  word-break: break-all;
+}
+
+.copyBtn {
+  padding: 4px 10px;
+  border-radius: 4px;
+  border: 1px solid #30363d;
+  background: #21262d;
+  color: #e6edf3;
+  cursor: pointer;
+  font-size: 11px;
+}
+.copyBtn:hover { background: #30363d; }
